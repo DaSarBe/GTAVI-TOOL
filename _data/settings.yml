@@ -1,0 +1,699 @@
+# ===== GTA6 最佳設定資料 =====
+# 由多家攻略站整理（每項 sources 附來源）。consensus：多數攻略推薦／單一攻略建議／依個人喜好／各攻略說法不一
+- id: first
+  name: 先調這幾項
+  icon: ⭐
+  intro: 剛進遊戲先花一分鐘調這幾項，就能少踩很多坑。其他細項可以玩個十幾分鐘、有感覺再慢慢微調，不用一次全改。
+  items:
+  - name: 導航體驗（Navigation Experience）
+    path: 首次開機設定 / 設定 › UI（Navigation）
+    default: 小地圖（Minimap，動態顯示）
+    recommend: 小地圖常駐（Minimap Always On）
+    why: 預設小地圖不會一直在畫面上，Leonida 又超大，常駐比較不容易迷路。想要乾淨畫面的人再改成動態版本就好。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 字幕（Subtitles）
+    path: 首次開機設定 / 設定 › UI（Subtitles & Captions）
+    default: 首次設定為關（Off），進入設定後顯示為僅任務（Mission Only）
+    recommend: 開啟，並選「全部對白」（All Dialogue），背景（Background）開
+    why: 劇情對白很多，開字幕才不會漏掉細節，音量開小或環境吵的時候也很有用。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 動態模糊強度（Motion Blur Strength）
+    path: 設定 › 顯示（Display）› Visual Effects
+    default: 3
+    recommend: 調到 0～1
+    why: 主機只有 30 FPS，模糊開太多畫面會更糊、瞄準也比較悶，調低會清楚不少。注意這只是畫面偏好，不會提升幀數。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
+  - name: HDR 校正（HDR Calibration）
+    path: 首次開機設定 / 設定 › 顯示（Display）
+    default: Max Brightness 600、Black Levels 50、Paper White 50
+    recommend: 螢幕支援 HDR 就照畫面指示校正
+    why: 校正完高光和暗部才會正常，不會一片死白或黑成一團。多數攻略都叫你開機第一件事就做。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 控制方案（Control Scheme）
+    path: 設定 › 控制方案（Control Scheme）
+    default: Default（跑步／衝刺在 L3）
+    recommend: 玩過 GTA 5 的老玩家選 Classic；新手維持 Default
+    why: 預設衝刺改成按下左搖桿（L3），Classic 則把衝刺放回 X／A。Dexerto 建議兩個平台都先用 Default，其他幾篇則建議老玩家直接換 Classic，所以看你的肌肉記憶。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 介面文字大小（UI Text Size）
+    path: 首次開機設定 / 設定 › UI
+    default: Small
+    recommend: 隔著電視坐沙發玩就選 Medium 或 Large
+    why: 一篇攻略建議先試 Medium、不夠再 Large，另一篇則說 Small 的文字與圖示比例最平衡，所以字看不清楚再放大就對了。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 瞄準模式（Targeting）
+    path: 設定 › 遊戲（Gameplay）› Combat
+    default: Partial（部分輔助，三選一的第二項）
+    recommend: 新手可先用 Lock-On，上手後改 Partial 或 Free Aim
+    why: 有人說新手用 Lock-On 比較輕鬆，也有人覺得全開鎖定輔助太重，想自己控制就用 Free Aim。切到 Free Aim 之後記得把 Shooting Assist 和 Drive-By Assist 也關掉，不然近距離還是會被拉。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+- id: display
+  name: 畫面與顯示
+  icon: 🖥️
+  intro: 主機版固定 30 FPS，遊戲內沒有畫質／效能模式，也不能選渲染解析度，所以這裡能調的主要是 HDR 和各種畫面特效。攻略提到主機版內部解析度約 1440p，PS5 Pro 另有 PSSR 升頻與光線追蹤陰影，但同樣鎖 30 FPS。
+  items:
+  - name: HDR（HDR）
+    path: 設定 › 顯示（Display）
+    default: 開
+    recommend: 螢幕支援就保持開啟
+    why: 開 HDR 對比和色彩會明顯好看，但前提是電視或螢幕本身也有開。不支援的話就當成 SDR 玩。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: HDR 校正（HDR Calibration）
+    path: 設定 › 顯示（Display）
+    default: Max Brightness 600、Black Levels 50、Paper White 50
+    recommend: 畫面怪怪的就重跑一次校正，調到參考標誌「剛好勉強看得到」
+    why: 設定裡可以隨時重開和首次開機同一套工具，R1／RB 換測試圖，三角形可隱藏 UI 看得更清楚。電視換設定或畫面偏亮偏暗時很好用。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 動態模糊強度（Motion Blur Strength）
+    path: 設定 › 顯示（Display）› Visual Effects
+    default: 3
+    recommend: 想要畫面銳利就調到 0～1
+    why: 30 FPS 下模糊太重會讓轉鏡頭和開車都比較糊。不過有攻略把它視為純個人喜好，覺得自然就留著也沒問題。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 玩家狀態效果強度／受擊效果強度（Player Status Effects Intensity／Hit Effects Intensity）
+    path: 設定 › 顯示（Display）
+    default: 5
+    recommend: 嫌畫面太花可調到 2～3
+    why: 受擊效果包含血濺、子彈擦過、護甲被打中時的畫面邊緣特效。打起來覺得干擾視線就降低一點。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 警覺效果強度（Awareness Effects Intensity）
+    path: 設定 › 顯示（Display）
+    default: 5
+    recommend: 依個人喜好調整
+    why: 這是警察或畫面外威脅出現時的畫面邊緣警示。想要有提示就留著，覺得吵就調低。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 血腥強度與肢體斷離（Blood & Gore Intensity／Dismemberment）
+    path: 設定 › 顯示（Display）› Visual Effects
+    recommend: 依個人接受度調整（血量有三段，斷肢是開關）
+    why: 不想看太血腥就在這裡調。純粹口味問題，沒有對錯。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 高對比著色器（High Contrast Shaders）
+    path: 設定 › 顯示（Display）› Visual Effects
+    recommend: 覺得畫面資訊不好辨識時再開啟
+    why: Rockstar 官方指南有列這項，主要是提升可讀性。來源沒說預設值或實際效果細節，建議自己開來看看。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+- id: combat
+  name: 瞄準與戰鬥
+  icon: 🎯
+  intro: GTA 6 讓你自己決定遊戲幫你瞄準多少。預設是「部分輔助」，想更有挑戰或更輕鬆，都可以在遊戲（Gameplay）分頁調整。
+  items:
+  - name: 瞄準模式（Targeting）
+    path: 設定 › 遊戲（Gameplay）› Combat
+    default: Partial（準星會往附近目標靠近但不鎖定）
+    recommend: 新手 Lock-On、想自己控制就 Free Aim，中間值是 Partial
+    why: 有攻略建議新手先 Lock-On 再慢慢放手，也有攻略認為全開鎖定輔助太重，改用 Free Aim 比較有手感。選哪個主要看你想要多少協助。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 射擊輔助／車內射擊輔助（Shooting Assist／Drive-By Assist）
+    path: 設定 › 遊戲（Gameplay）› Combat
+    default: 開
+    recommend: 改用 Free Aim 的話兩項手動關閉
+    why: 光把 Targeting 切到 Free Aim 並不會關掉其他輔助，近距離還是會被帶一下。想完全自己瞄就要記得這兩項也關。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://allthings.how/?p=360484
+  - name: 瞄準輔助強度（Aim Assist Strength）
+    path: 設定 › 遊戲（Gameplay）› Combat
+    default: 4
+    recommend: 覺得輔助太黏就往下調，想輕鬆就維持預設
+    why: 來源只確認預設是 4，沒有給出明確建議數字。想少一點輔助感，建議一次調一格慢慢找。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 威脅提示（Threat Indicators）
+    path: 設定 › UI（Combat）
+    default: 開
+    recommend: 保持開啟
+    why: 會在畫面上顯示附近威脅或正在跟你交戰的敵人，聽不到或看不到的時候很救命，對聽力不便的玩家更有用。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360657
+    - https://allthings.how/?p=360484
+  - name: 瞄準準星輔助（Persistent Center Dot）
+    path: 設定 › UI（Reticle）
+    recommend: 容易暈 3D 的話開啟
+    why: 遊戲自己的說明是會在畫面中央常駐一個點，有助減輕動暈症。鏡頭一晃就不舒服的人值得試試。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+- id: controller
+  name: 手把與操作
+  icon: 🎮
+  intro: GTA 6 的手把選項是系列最細的，不能自訂單顆按鍵，但靈敏度、加速度、反應曲線、死區都能調。建議先調靈敏度、用順了再換反應曲線，一次改太多會搞不清楚是哪個有效。
+  items:
+  - name: 瞄準靈敏度（Horizontal／Vertical Aim Sensitivity）
+    path: 設定 › 手把（Controller）› Aim & Look Sensitivity
+    default: 7
+    recommend: 覺得準星飄就調低到 5～6
+    why: Dexerto 的設定是橫向、縱向都 5，iGeeks 建議 5～6，但也有人覺得預設 7 沒問題。這是手感問題，慢慢微調最準。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+  - name: 視角靈敏度（Horizontal／Vertical Look Sensitivity）
+    path: 設定 › 手把（Controller）› Aim & Look Sensitivity
+    default: 7
+    recommend: 可參考橫向 8、縱向 7 再微調
+    why: 這組是 Dexerto 單一來源的參考值，想轉鏡頭快一點的話橫向可以稍微加。實際還是要看你的手把習慣。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 視角加速度／瞄準加速度（Look Acceleration／Aim Acceleration）
+    path: 設定 › 手把（Controller）› Aim & Look Sensitivity
+    default: 7
+    recommend: 想減少「黏黏」的手感可往下試，例如視角 6、瞄準 4
+    why: 預設 7 有人覺得偏遲鈍，Beebom 作者是自己調過再用，Dexerto 則給 6 和 4。數字只當起點，沒有標準答案。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 瞄準反應曲線（Aim Response Curve）
+    path: 設定 › 手把（Controller）
+    default: Standard（共四種）
+    recommend: 先維持 Standard，想要更精準或更直接再換
+    why: Standard 是漸進式加速；Linear 是搖桿與鏡頭速度 1 比 1；Precision 則是中心附近小幅輸入減慢、邊緣快速加速。各攻略推不同的：Dexerto 用 Standard、Beebom 偏愛 Precision、iGeeks 建議試 Linear。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 搖桿死區（Deadzone Left／Right Stick）
+    path: 設定 › 手把（Controller）› DualSense Wireless Controller Features
+    recommend: 左右都先設 2，鬆開搖桿畫面若還在動就每次加 1
+    why: 不要直接設 0，手把有點飄移的話鏡頭會自己亂轉。兩篇攻略都以 2 為起點，再依實際漂移調整。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+  - name: '飛行器操作反向（Inverted Controls: Aircraft Movement）'
+    path: 設定 › 手把（Controller）› Inverted Controls
+    default: 開
+    recommend: 第一次開飛機若覺得方向反了就改關
+    why: 這項獨立於一般視角的反向設定，預設是開，新手一上直升機就可能一頭栽下去。不過 Dexerto 的推薦值是維持 On，所以也看你原本習慣怎麼飛。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+  - name: '視角／移動／3D 地圖旋轉反向（Inverted Controls: Look／Movement／3D Map Rotation）'
+    path: 設定 › 手把（Controller）› Inverted Controls
+    default: Default
+    recommend: 維持 Default，除非你一向習慣反向
+    why: 這三項各自獨立，沒特別習慣就別動，省得搞混。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+  - name: 振動與觸覺強度（Vibration & Haptics Strength）
+    path: 設定 › 手把（Controller）
+    recommend: 參考 5，覺得手酸或太吵就調低
+    why: Dexerto 的設定是 5；iGeeks 則提醒長時間玩可能會有手把疲勞，想要沉浸感就維持高一點。純看你覺得舒不舒服。
+    platform: PS5
+    consensus: 依個人喜好
+    sources:
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: 自適應扳機阻力／振動（Adaptive Triggers Resistance／Vibration）
+    path: 設定 › 手把（Controller）
+    recommend: 調低，Dexerto 直接關閉
+    why: 阻力在長時間遊玩、尤其開車或射擊時容易讓手指累。想要沉浸感可以留著，但攻略都傾向調低。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: 自適應限速器（Adaptive Speed Limiter）
+    path: 設定 › 手把（Controller）
+    recommend: Dexerto 建議關閉
+    why: Beebom 提到這是全新的駕駛扳機選項，Dexerto 的設定是關。來源沒有詳細說明作用，不習慣就先關。
+    platform: PS5
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+  - name: 觸控板按鈕（Touch Pad Button）
+    path: 設定 › 手把（Controller）
+    default: Map
+    recommend: 維持 Map
+    why: 預設就是開地圖，Dexerto 的推薦也一樣，不用特別改。
+    platform: PS5
+    consensus: 單一攻略建議
+    sources:
+    - https://www.dexerto.com/wikis/gta-6/best-controller-settings/
+    - https://allthings.how/?p=360484
+  - name: 移動速度（Movement Speed）
+    path: 設定 › 遊戲（Gameplay）› Movement
+    default: Walk（四選一的第一項）
+    recommend: 改 Jog
+    why: 預設走路超慢，探索 Leonida 會很有耐心考驗。改慢跑就快多了，想慢慢逛再切回來。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+- id: camera
+  name: 鏡頭
+  icon: 🎥
+  intro: 鏡頭分頁依情境分成徒步、載具、飛行器、水下和電影視角，另外有一組舒適度（Comfort）選項。容易暈的人建議從舒適度那組開始降。
+  items:
+  - name: 鏡頭晃動（Camera Shake）
+    path: 設定 › 鏡頭（Camera）› Comfort
+    recommend: 想要畫面穩定就關閉
+    why: 30 FPS 下晃動太多瞄準會變得更重、畫面也更卡，長時間遊玩也容易累。預設值偏高，需要自己手動調低。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+  - name: 鏡頭擺動（Camera Bob）
+    path: 設定 › 鏡頭（Camera）› Comfort
+    recommend: 調到 3～5
+    why: 擺動太多眼睛會比較累，調低後畫面平穩不少。這個數字只是單一攻略的建議。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+  - name: 武器晃動（Weapon Sway）
+    path: 設定 › 鏡頭（Camera）› Comfort
+    recommend: 想更穩就調低
+    why: 和鏡頭晃動、擺動一樣屬於舒適度選項，預設就是開或偏高，容易暈的人要自己降。來源沒有給具體數值。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360657
+  - name: 撞車鏡頭與擊殺特寫頻率（Cinematic Crash Cameras／Kill Shots）
+    path: 設定 › 鏡頭（Camera）
+    recommend: 嫌打斷節奏就降低頻率
+    why: 這些電影運鏡會打斷操作，覺得煩的話可以調低出現的頻率。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+- id: hud
+  name: 介面與 HUD
+  icon: 🧭
+  intro: UI 分頁是最長的一頁（約 70 項），包含字體、小地圖、字幕、準星、通知和單位。大多數是個人喜好，下面挑最值得動的。
+  items:
+  - name: 介面文字大小（UI Text Size）
+    path: 設定 › UI
+    default: Small
+    recommend: 坐遠一點玩就試 Medium，再不行改 Large
+    why: 預設字有點小，隔著電視會吃力。不過也有攻略覺得 Small 的字與圖示比例最平衡，所以看自己螢幕距離。
+    platform: 全平台
+    consensus: 各攻略說法不一
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 小地圖與導航（Minimap／Navigation）
+    path: 設定 › UI（Navigation）
+    default: Minimap 開、Minimap Size 為 Default、Compass 關
+    recommend: 小地圖常駐（Minimap Always On）
+    why: 想看羅盤的話要選「Minimap & Compass (Dynamic)」。多數人建議小地圖常駐，找路和看目標比較方便。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 字幕（Subtitles）
+    path: 設定 › UI（Subtitles & Captions）
+    default: Mission Only
+    recommend: All Dialogue 並開啟 Background
+    why: 預設只在任務中顯示字幕，想要連閒聊也有字就改全部。Background 預設是關，開了在亮背景上比較容易讀。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 小地圖與標記大小（Map Blip Size／Minimap Blip Size／In-World Marker Size）
+    path: 設定 › UI
+    default: Default
+    recommend: 看不清楚圖示再調大
+    why: 這三項分別控制大地圖、小地圖和世界中的標記大小，視力不好或螢幕小時特別有用。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+    - https://allthings.how/?p=360484
+  - name: 小遊戲介面（Mini Game UI）
+    path: 設定 › UI
+    recommend: 保持開啟
+    why: 這是撬鎖、接線發動等小遊戲的操作提示，遊戲本身警告關掉可能讓部分內容更難玩。除非你很熟了，不然先留著。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360484
+  - name: 距離單位（Units of Measurement）
+    path: 設定 › UI
+    default: 距離為英制（Imperial）
+    recommend: 習慣公制就改公制
+    why: 距離、重量、溫度都可以分開改，GPS 距離想顯示公里也是在這裡設定。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+- id: audio
+  name: 音效
+  icon: 🔊
+  intro: 音效分頁約 15 項，音量滑桿分成主音量、對白、音樂、媒體，另外有一組設定給聽力輔助和直播用。
+  items:
+  - name: 禁用授權音樂（Mute Licensed Music）
+    path: 設定 › 音效（Audio）
+    default: 關
+    recommend: 直播或錄影時開啟
+    why: 開了就會把授權歌曲靜音，直播比較不會被版權警告。如果有開字幕，音樂的字幕還是會顯示。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 音量分配（Master Volume／Dialogue／Music／SFX）
+    path: 設定 › 音效（Audio）
+    default: 主音量 10
+    recommend: 對白調高，音樂與音效約 7～8
+    why: 對白比較重要，劇情不想漏聽就拉高。這是單一攻略的個人建議，隨你喜好調。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 單聲道音訊（Mono Audio）
+    path: 設定 › 音效（Audio）› Setup
+    default: 關
+    recommend: 單耳聽力或只戴一邊耳機才開
+    why: 會把聲音平均分配到左右聲道。一般情況不用動。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 耳鳴減輕（Tinnitus Reduction）
+    path: 設定 › 音效（Audio）› Setup
+    default: 關
+    recommend: 對尖銳高頻聲音敏感再開
+    why: 來源只列出預設關閉，沒有更詳細的說明，所以有需要的人自己試。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: GPS 語音（GPS Voice）
+    path: 設定 › 音效（Audio）› Setup
+    default: 關（四選一的第四項）
+    recommend: 想要語音導航就自己改開
+    why: 預設是不講話的，喜歡有人報路的玩家要去改。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 手把喇叭與警用掃描器（Controller Speaker／Controller Cop Scanner）
+    path: 設定 › 音效（Audio）› Setup
+    default: 喇叭開、警用掃描器關
+    recommend: 依個人喜好
+    why: 這是 DualSense 手把喇叭的功能選項，不喜歡手把出聲就把喇叭關掉。
+    platform: PS5
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+- id: accessibility
+  name: 無障礙
+  icon: ♿
+  intro: 無障礙選項不集中在同一個分頁，遊戲（Gameplay）分頁有專屬的 Accessibility 區塊，其他散在 UI、顯示、鏡頭和音效。Rockstar 官方指南只列出類別，沒有說明每項細節。
+  items:
+  - name: 連點輔助（Tap Assist）
+    path: 設定 › 遊戲（Gameplay）› Accessibility
+    recommend: 不想狂按按鍵就開啟
+    why: 開了之後按一下可以算成 2、3 或 4 次，或是改成長按。Classic 配置的老玩家也推薦搭配使用。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-controller-settings/
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 長按輔助與長按延遲（Hold Assist／Hold Delay）
+    path: 設定 › 遊戲（Gameplay）› Accessibility
+    recommend: 手指容易累就調整
+    why: 這兩項就放在 Tap Assist 底下，可以搭配調整長按的判定。來源沒有更多細節。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+  - name: 瞄準／互動改為切換（Aiming／Interact toggle）
+    path: 設定 › 遊戲（Gameplay）› Accessibility
+    default: 按住（Hold）
+    recommend: 不想一直按住就改成點按切換
+    why: 瞄準、互動、方向鍵動作和裝備選單預設都是按住。長時間遊玩把常用的改成切換，手會舒服很多。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 簡化小遊戲（Simplified Mini Games）
+    path: 設定 › 遊戲（Gameplay）› Accessibility
+    recommend: 覺得健身、接線發動、打籃球這類操作卡手就開
+    why: 遊戲說明是簡化那些需要連續輸入的情境。想輕鬆過關或手不方便的玩家可以考慮。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 螢幕朗讀（Screen Narration）
+    path: 首次開機設定（PS5 按 Square 切換）
+    default: 關
+    recommend: 需要語音讀出選單才開
+    why: 會朗讀支援的選單文字和 UI。沒有需要就維持關閉，之後也可以再改。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://allthings.how/?p=360484
+  - name: 降低載具損壞／輔助戰鬥／自動駕駛（Reduced Vehicle Damage／Accessible Combat／Auto Drive）
+    path: 設定 › 遊戲（Gameplay）› Accessibility
+    recommend: 想讓任務簡單點就開
+    why: GTA 6 沒有難度選項，這幾項是少數可以讓任務變輕鬆的辦法。來源沒有說明預設值和細節。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://www.igeeksblog.com/best-gta-6-settings/
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+  - name: 追蹤軌跡色盲模式（Focus Trail Colorblind Mode）
+    path: 設定 › 顯示（Display）
+    recommend: 色覺辨識有困難時開啟
+    why: 遊戲說明是替軌跡加強顏色，幫助辨識與輔助色盲。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360657
+  - name: 高對比著色器（High Contrast Shaders）
+    path: 設定 › 顯示（Display）› Visual Effects
+    recommend: 覺得畫面資訊不好辨識時再開啟
+    why: 官方指南有把它列為可讀性與無障礙的選項，來源沒有說明預設值。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
+    - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+- id: console
+  name: 主機系統設定
+  icon: 🎛️
+  intro: 這些是 PS5 系統層級的設定，不會讓你超過 30 FPS，但能讓影像、音效和手把表現更好。本次來源沒有提到 Xbox 的系統設定，所以下面都是 PS5。
+  items:
+  - name: HDR 開關與調整（HDR／Adjust HDR）
+    path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
+    recommend: HDR 設成「支援時開啟（On When Supported）」，再跑 Adjust HDR
+    why: 不支援 HDR 的遊戲會自動回到一般畫質，比較安全。電視或螢幕連 PS5 的 HDMI 輸入也要記得開 HDR。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: 解析度（Resolution）
+    path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
+    recommend: 設為 Automatic，4K 電視可選 2160p
+    why: 讓主機輸出螢幕支援的最高解析度就對了。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: VRR（VRR）
+    path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
+    recommend: 設 Automatic，並開啟 Apply to Unsupported Games
+    why: 30 FPS 偶爾掉幀時，VRR 能減少撕裂、讓畫面順一點。前提是你的電視或螢幕支援。
+    platform: PS5
+    consensus: 單一攻略建議
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+  - name: 120Hz 輸出（120 Hz Output）
+    path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
+    recommend: 設 Automatic 或開啟
+    why: 開了不代表遊戲會跑 120 FPS，但能讓輸出保持最佳狀態。兩篇攻略寫法略有不同，一篇說開啟、一篇說 Automatic，都是配合顯示器能力。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: 3D 音效（3D Audio）
+    path: 設定 › 音效（Sound）› 3D Audio（耳機／電視喇叭）
+    recommend: 戴耳機就建立個人化 3D 音效設定檔並啟用
+    why: 3D 音效能讓你更容易分辨聲音來源，GTA 6 的音場做得很細。不想建立個人化設定檔也可以用預設選項。
+    platform: PS5
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: 預設遊戲模式（Game Presets）
+    path: 設定 › 已儲存資料與遊戲／應用程式設定 › 遊戲預設
+    recommend: 維持預設即可
+    why: 有兩篇上市前的 PS5 攻略建議選「效能模式」，但 GTA6 上市後確認主機版固定 30 FPS、沒有效能模式，所以這個系統設定對 GTA6 幾乎沒有影響，不用特地去改。
+    platform: PS5
+    consensus: 各攻略說法不一
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://beebom.com/best-gta-6-graphics-settings/
+  - name: DualSense 振動與扳機強度（Vibration Intensity／Trigger Effect Intensity）
+    path: 設定 › 配件 › 手把（一般）
+    recommend: 嫌扳機干擾就調低，想要沉浸感就維持高
+    why: 系統層級也能調手把強度。PlayStation 也確認 GTA VI 的 DualSense 效果可以透過無障礙設定調整。
+    platform: PS5
+    consensus: 依個人喜好
+    sources:
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
+- id: tv
+  name: 電視設定
+  icon: 📺
+  intro: 電視或螢幕端沒設對，主機端調再多也沒用。來源只有簡單提到幾項，下面是有寫到的。
+  items:
+  - name: 遊戲模式（Game Mode）
+    recommend: 開啟
+    why: 可以減少輸入延遲，操作會更跟手。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: HDMI 輸入的 HDR（HDR on HDMI Input）
+    recommend: 把接主機那個 HDMI 輸入的 HDR 打開
+    why: 主機設定開了 HDR，電視這端沒開還是看不到效果。
+    platform: 全平台
+    consensus: 多數攻略推薦
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+  - name: VRR 與 120Hz 支援（VRR／120Hz）
+    recommend: 確認你的電視或螢幕有支援再啟用
+    why: 主機端的 VRR 和 120Hz 輸出都需要相容的顯示器才有用，沒支援的話就不用勉強。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/

@@ -1,6 +1,37 @@
 <footer class="site-footer">
   <div class="wrap">
-    <p>© {{ site.time | date: '%Y' }} {{ site.title }}</p>
-    <p class="disclaimer">本站為玩家自製之非官方網站，與 Rockstar Games、Take-Two Interactive 無任何關聯。Grand Theft Auto 及相關名稱為其各自擁有者之商標。</p>
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">VI</span><span class="logo-text">{{ site.short_title }}<small>GTA VI 中文攻略</small></span></a>
+        <p>台灣玩家經營的 GTA VI 繁體中文攻略站。所有資料附上參考來源，並標示查證程度。</p>
+      </div>
+      <div>
+        <h4>網站導覽</h4>
+        <ul>
+          <li><a href="{{ '/guides/' | relative_url }}">攻略文章</a></li>
+          <li><a href="{{ '/hidden/' | relative_url }}">隱藏武器與車輛地圖</a></li>
+          <li><a href="{{ '/settings/' | relative_url }}">最佳設定</a></li>
+          <li><a href="{{ '/checklist/' | relative_url }}">進度清單</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>關於本站</h4>
+        <ul>
+          <li><a href="{{ '/about/' | relative_url }}">關於我們</a></li>
+          <li><a href="{{ '/editorial/' | relative_url }}">編輯原則與查證方式</a></li>
+          <li><a href="{{ site.repo_url }}/issues/new" target="_blank" rel="noopener">回報錯誤</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © {{ site.time | date: '%Y' }} {{ site.title }}<br>
+      本站為玩家自製之非官方網站，與 Rockstar Games、Take-Two Interactive 無任何關聯。Grand Theft Auto、Leonida 地圖及相關名稱與素材為其各自擁有者所有。
+    </div>
   </div>
 </footer>
+<script>
+(function () {
+  var b = document.querySelector('.nav-toggle'), n = document.querySelector('.nav');
+  if (b) b.addEventListener('click', function () { var o = n.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+})();
+</script>

@@ -1,0 +1,89 @@
+---
+layout: default
+title: GTA6 最佳設定
+description: GTA6 最佳設定總整理：畫面、HDR、瞄準、手把靈敏度與死區、鏡頭、HUD、音效、無障礙、PS5 系統與電視設定，每項附建議值、原因與來源。
+permalink: /settings/
+---
+{% assign total = 0 %}{% for c in site.data.settings %}{% assign total = total | plus: c.items.size %}{% endfor %}
+<div class="page-head">
+  <p class="crumb"><a href="{{ '/' | relative_url }}">首頁</a> › 最佳設定</p>
+  <span class="eyebrow">Settings Guide</span>
+  <h1>GTA6 最佳設定</h1>
+  <p>整理自多家攻略站，共 {{ site.data.settings.size }} 大類、{{ total }} 項設定。每一項都寫出<strong>建議值</strong>、<strong>為什麼這樣調</strong>和來源。主機版固定 30 FPS，這些設定不會提高幀數，但能讓畫面更清楚、操作更順手。</p>
+</div>
+
+<div class="legend" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+  <div><span class="cons cons-ok">多數攻略推薦</span><br><span class="meta">2 個以上來源建議一致</span></div>
+  <div><span class="cons cons-one">單一攻略建議</span><br><span class="meta">只有一家攻略這樣建議，參考用</span></div>
+  <div><span class="cons cons-pref">依個人喜好</span><br><span class="meta">沒有標準答案，給你調整方向</span></div>
+  <div><span class="cons cons-mixed">各攻略說法不一</span><br><span class="meta">說法有分歧，兩邊都列出來</span></div>
+</div>
+
+<div class="set-layout" style="margin-top:28px">
+  <nav class="set-nav" aria-label="設定分類">
+    {% for c in site.data.settings %}<a href="#{{ c.id }}">{{ c.icon }} {{ c.name }}</a>{% endfor %}
+  </nav>
+  <div>
+    <div class="set-filter cat-chips" id="set-filter">
+      <button type="button" class="on" data-p="">全部平台</button>
+      <button type="button" data-p="PS5">PS5／PS5 Pro</button>
+      <button type="button" data-p="Xbox">Xbox</button>
+      <button type="button" data-c="多數攻略推薦">只看多數推薦</button>
+    </div>
+    {% for c in site.data.settings %}
+    <section class="set-section" id="{{ c.id }}">
+      <h2><span>{{ c.icon }}</span>{{ c.name }}</h2>
+      <p>{{ c.intro }}</p>
+      {% for i in c.items %}
+      {% case i.consensus %}{% when '多數攻略推薦' %}{% assign cc = 'cons-ok' %}{% when '單一攻略建議' %}{% assign cc = 'cons-one' %}{% when '依個人喜好' %}{% assign cc = 'cons-pref' %}{% else %}{% assign cc = 'cons-mixed' %}{% endcase %}
+      <article class="set-card" data-platform="{{ i.platform }}" data-cons="{{ i.consensus }}">
+        <div>
+          <h3>{{ i.name }}</h3>
+          {% if i.path %}<span class="path">{{ i.path }}</span>{% endif %}
+        </div>
+        <div class="set-value">
+          <span class="rec">{{ i.recommend }}</span>
+          {% if i.default %}<span class="def">預設：{{ i.default }}</span>{% endif %}
+        </div>
+        <p class="why">{{ i.why }}</p>
+        <div class="foot">
+          <span class="cons {{ cc }}">{{ i.consensus }}</span>
+          <span>{{ i.platform }}</span>
+          {% if i.sources %}<span>來源：{% for s in i.sources %}<a href="{{ s }}" target="_blank" rel="noopener nofollow">[{{ forloop.index }}]</a> {% endfor %}</span>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+    {% endfor %}
+    <div class="report">
+      <p>遊戲更新後選項變了，或你有更好的設定建議？</p>
+      <a class="btn" href="{{ site.repo_url }}/issues/new?title=%E6%9C%80%E4%BD%B3%E8%A8%AD%E5%AE%9A%E5%9B%9E%E5%A0%B1" target="_blank" rel="noopener">回報或建議</a>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var btns = document.querySelectorAll('#set-filter button'), cards = document.querySelectorAll('.set-card');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      btns.forEach(function (x) { x.classList.toggle('on', x === b); });
+      cards.forEach(function (c) {
+        var pf = c.dataset.platform, ok = true;
+        if (b.dataset.p) ok = pf === '全平台' || pf.indexOf(b.dataset.p) === 0;
+        if (b.dataset.c) ok = c.dataset.cons === b.dataset.c;
+        c.hidden = !ok;
+      });
+      document.querySelectorAll('.set-section').forEach(function (s) {
+        s.hidden = !s.querySelector('.set-card:not([hidden])');
+      });
+    });
+  });
+  var links = document.querySelectorAll('.set-nav a');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+    }, { rootMargin: '-90px 0px -65% 0px' });
+    document.querySelectorAll('.set-section').forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>

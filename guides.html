@@ -1,18 +1,42 @@
 ---
 layout: default
 title: 攻略文章
+description: GTA6 攻略文章總覽：新手入門、獎盃、收集品、作弊碼、賺錢方法、通緝系統與遊戲新聞。
 permalink: /guides/
 ---
-<h1>攻略文章</h1>
-{% assign groups = site.posts | group_by: "category_name" %}
+<div class="page-head">
+  <p class="crumb"><a href="{{ '/' | relative_url }}">首頁</a> › 攻略</p>
+  <h1>攻略文章</h1>
+  <p class="meta">共 {{ site.posts.size }} 篇，依分類整理。所有文章都附上參考來源。</p>
+</div>
+{% assign groups = site.posts | group_by: "category_name" | sort: "name" %}
+<div class="cat-chips" id="cat-filter">
+  <button type="button" class="on" data-cat="">全部</button>
+  {% for g in groups %}<button type="button" data-cat="{{ g.name | slugify: 'raw' }}">{{ g.name }}</button>{% endfor %}
+</div>
 {% for g in groups %}
-<h2>{% if g.name == "" %}其他{% else %}{{ g.name }}{% endif %}</h2>
-<ul class="post-list">
-  {% for post in g.items %}
-  <li>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span class="meta">{{ post.date | date: '%Y/%m/%d' }}</span>
-  </li>
-  {% endfor %}
-</ul>
+<section class="cat-section" id="cat-{{ g.name | slugify: 'raw' }}" data-cat="{{ g.name | slugify: 'raw' }}">
+  <div class="section-head" style="margin-top:36px"><h2>{{ g.name }}</h2><span class="meta">{{ g.items.size }} 篇</span></div>
+  <div class="post-grid">
+    {% for post in g.items %}
+    <a class="post-card" href="{{ post.url | relative_url }}">
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.description }}</p>
+      <span class="meta">{% if post.updated %}更新 {{ post.updated | date: '%Y/%m/%d' }}{% else %}{{ post.date | date: '%Y/%m/%d' }}{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
 {% endfor %}
+<script>
+(function () {
+  var btns = document.querySelectorAll('#cat-filter button'), secs = document.querySelectorAll('.cat-section');
+  function pick(c) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.dataset.cat === c); });
+    secs.forEach(function (s) { s.hidden = c && s.dataset.cat !== c; });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { pick(b.dataset.cat); }); });
+  var h = decodeURIComponent(location.hash.replace('#cat-', ''));
+  if (h && document.querySelector('.cat-section[data-cat="' + h + '"]')) pick(h);
+})();
+</script>

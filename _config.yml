@@ -12,6 +12,9 @@ baseurl: "/GTAVI-TOOL"
 # Google Search Console 驗證碼（只填 content="..." 引號裡那串）
 google_site_verification: ""
 
+# 回報錯誤用的 GitHub repo
+repo_url: "https://github.com/DaSarBe/GTAVI-TOOL"
+
 timezone: Asia/Taipei
 permalink: /guides/:year/:month/:title/
 markdown: kramdown

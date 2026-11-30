@@ -1,11 +1,47 @@
 ---
 layout: default
 ---
-<article class="post">
-  <p class="crumb"><a href="{{ '/guides/' | relative_url }}">攻略</a>{% if page.category_name %} › {{ page.category_name }}{% endif %}</p>
-  <h1>{{ page.title }}</h1>
-  <p class="meta">發布：{{ page.date | date: '%Y/%m/%d' }}{% if page.updated %}　更新：{{ page.updated | date: '%Y/%m/%d' }}{% endif %}</p>
-  <div class="post-body">
-    {{ content }}
-  </div>
-</article>
+{% assign src_part = content | split: '參考來源</h2>' %}
+{% if src_part.size > 1 %}{% assign src_count = src_part.last | split: '<li>' | size | minus: 1 %}{% else %}{% assign src_count = 0 %}{% endif %}
+{% assign chars = content | strip_html | strip_newlines | size %}
+{% assign minutes = chars | divided_by: 450 | plus: 1 %}
+<div class="post">
+  <article class="post-main">
+    <header class="post-head">
+      <p class="crumb"><a href="{{ '/' | relative_url }}">首頁</a> › <a href="{{ '/guides/' | relative_url }}">攻略</a>{% if page.category_name %} › <a href="{{ '/guides/' | relative_url }}#cat-{{ page.category_name | slugify: 'raw' }}">{{ page.category_name }}</a>{% endif %}</p>
+      {% if page.category_name %}<span class="tag">{{ page.category_name }}</span>{% endif %}
+      <h1>{{ page.title }}</h1>
+      <div class="post-meta">
+        <span>發布 {{ page.date | date: '%Y/%m/%d' }}</span>
+        {% if page.updated %}<span>最後更新 {{ page.updated | date: '%Y/%m/%d' }}</span>{% endif %}
+        <span>閱讀約 {{ minutes }} 分鐘</span>
+        {% if src_count > 0 %}<span>參考來源 {{ src_count }} 個</span>{% endif %}
+      </div>
+      <p class="trust-note">本文整理自多家遊戲媒體與攻略站的公開資料，並標示查證程度（已確認／單一來源／各站說法不一）。<a href="{{ '/editorial/' | relative_url }}">了解我們怎麼查證 →</a></p>
+      <details class="toc-mobile"><summary>文章目錄</summary><nav class="toc" data-toc></nav></details>
+    </header>
+    <div class="post-body">
+      {{ content }}
+    </div>
+    <div class="report">
+      <p>發現資料有誤，或遊戲更新後內容變了嗎？</p>
+      <a class="btn" href="{{ site.repo_url }}/issues/new?title={{ page.title | url_encode }}" target="_blank" rel="noopener">回報錯誤</a>
+    </div>
+    {% assign related = site.posts | where: "category_name", page.category_name | where_exp: "p", "p.url != page.url" %}
+    {% if related.size < 3 %}{% assign related = site.posts | where_exp: "p", "p.url != page.url" %}{% endif %}
+    <section class="related">
+      <h2>延伸閱讀</h2>
+      <div class="post-grid">
+        {% for p in related limit:3 %}
+        <a class="post-card" href="{{ p.url | relative_url }}">
+          {% if p.category_name %}<span class="tag tag-teal">{{ p.category_name }}</span>{% endif %}
+          <h3>{{ p.title }}</h3>
+          <span class="meta">{{ p.date | date: '%Y/%m/%d' }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+  </article>
+  <aside class="post-aside"><nav class="toc" data-toc></nav></aside>
+</div>
+<script src="{{ '/assets/js/toc.js' | relative_url }}"></script>

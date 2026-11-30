@@ -1,36 +1,71 @@
 ---
 layout: default
 ---
+{% assign weapons = site.data.hidden_items | where: "type", "weapon" %}
+{% assign vehicles = site.data.hidden_items | where: "type", "vehicle" %}
 <section class="hero">
-  <h1>{{ site.short_title }}</h1>
-  <p class="tagline">{{ site.tagline }}</p>
-  <p>{{ site.description }}</p>
+  <span class="eyebrow">GTA VI 繁體中文攻略</span>
+  <h1>罪城<span class="accent">生存指南</span></h1>
+  <p class="lead">從新手設定、隱藏武器到白金獎盃，台灣玩家整理的 GTA VI 攻略。每一筆資料都附來源、標示查證程度。</p>
   <div class="search-box">
-    <input id="search" type="search" placeholder="搜尋攻略，例如：賺錢、收集品…" autocomplete="off">
+    <label class="sr-only" for="search">搜尋攻略</label>
+    <input id="search" type="search" placeholder="搜尋攻略，例如：作弊碼、賺錢、Paul Walker…" autocomplete="off">
     <ul id="search-results"></ul>
   </div>
-</section>
-
-<section class="cards">
-  <a class="card" href="{{ '/guides/' | relative_url }}">
-    <h2>📖 攻略文章</h2>
-    <p>任務、賺錢、新手技巧，實際遊玩整理。</p>
-  </a>
-  <a class="card" href="{{ '/checklist/' | relative_url }}">
-    <h2>✅ 進度清單</h2>
-    <p>勾選完成項目，自動存在你的瀏覽器。</p>
-  </a>
-</section>
-
-<section>
-  <h2>最新攻略</h2>
-  <ul class="post-list">
-    {% for post in site.posts limit:6 %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <span class="meta">{{ post.date | date: '%Y/%m/%d' }}</span>
-    </li>
-    {% endfor %}
+  <ul class="trust-row">
+    <li>資料皆附參考來源</li>
+    <li>標示已確認／單一來源</li>
+    <li>上市後持續更新</li>
   </ul>
 </section>
+
+<div class="section-head"><h2>攻略工具</h2></div>
+<div class="tool-grid">
+  <a class="tool-card" href="{{ '/hidden/' | relative_url }}">
+    <span class="stat">{{ weapons.size }} 武器・{{ vehicles.size }} 載具</span>
+    <span class="ico">🗺️</span>
+    <h3>隱藏武器與車輛地圖</h3>
+    <p>官方 Leonida 地圖上標出隱藏物品，附解謎流程與示範影片。</p>
+  </a>
+  <a class="tool-card teal" href="{{ '/settings/' | relative_url }}">
+    <span class="ico">⚙️</span>
+    <h3>最佳設定</h3>
+    <p>畫面、瞄準、手把、HUD、主機與電視設定，一項一項告訴你怎麼調。</p>
+  </a>
+  <a class="tool-card" href="{{ '/checklist/' | relative_url }}">
+    <span class="ico">✅</span>
+    <h3>進度清單</h3>
+    <p>主線章節與白金路線，勾選後自動存在你的瀏覽器。</p>
+  </a>
+  <a class="tool-card teal" href="{{ '/guides/' | relative_url }}">
+    <span class="stat">{{ site.posts.size }} 篇</span>
+    <span class="ico">📖</span>
+    <h3>攻略文章</h3>
+    <p>獎盃、作弊碼、收集品、賺錢方法、通緝系統完整整理。</p>
+  </a>
+</div>
+
+<div class="section-head"><h2>最新攻略</h2><a href="{{ '/guides/' | relative_url }}">看全部 →</a></div>
+<div class="post-grid">
+  {% for post in site.posts limit:6 %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    {% if post.category_name %}<span class="tag">{{ post.category_name }}</span>{% endif %}
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.description }}</p>
+    <span class="meta">{% if post.updated %}更新 {{ post.updated | date: '%Y/%m/%d' }}{% else %}{{ post.date | date: '%Y/%m/%d' }}{% endif %}</span>
+  </a>
+  {% endfor %}
+</div>
+
+<div class="section-head"><h2>依分類瀏覽</h2></div>
+{% assign groups = site.posts | group_by: "category_name" | sort: "name" %}
+<div class="cat-chips">
+  {% for g in groups %}<a href="{{ '/guides/' | relative_url }}#cat-{{ g.name | slugify: 'raw' }}">{{ g.name }}（{{ g.items.size }}）</a>{% endfor %}
+</div>
+
+<div class="trust-band">
+  <div><b>📎 每筆資料都有出處</b><span>文章與地圖都附上參考來源，方便你自己查證。</span></div>
+  <div><b>🔍 標示查證程度</b><span>多家來源一致才標「已確認」，只有一家會清楚註明。</span></div>
+  <div><b>🛠️ 發現錯誤歡迎回報</b><span>遊戲更新或資料有誤，我們會盡快更正。<a href="{{ '/editorial/' | relative_url }}">編輯原則 →</a></span></div>
+</div>
 <script src="{{ '/assets/js/search.js' | relative_url }}" data-index="{{ '/search.json' | relative_url }}"></script>

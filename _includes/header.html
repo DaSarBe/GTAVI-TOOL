@@ -1,11 +1,17 @@
+{% assign u = page.url %}
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="{{ '/' | relative_url }}">{{ site.short_title }}</a>
-    <nav class="nav">
-      <a href="{{ '/guides/' | relative_url }}">攻略</a>
-      <a href="{{ '/hidden/' | relative_url }}">隱藏地圖</a>
-      <a href="{{ '/checklist/' | relative_url }}">進度清單</a>
-      <a href="{{ '/about/' | relative_url }}">關於</a>
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.short_title }} 首頁">
+      <span class="logo-mark">VI</span>
+      <span class="logo-text">{{ site.short_title }}<small>GTA VI 中文攻略</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="主選單">
+      <a href="{{ '/guides/' | relative_url }}" {% if u contains '/guides/' %}class="active"{% endif %}>攻略</a>
+      <a href="{{ '/hidden/' | relative_url }}" {% if u contains '/hidden/' %}class="active"{% endif %}>隱藏地圖</a>
+      <a href="{{ '/settings/' | relative_url }}" {% if u contains '/settings/' %}class="active"{% endif %}>最佳設定</a>
+      <a href="{{ '/checklist/' | relative_url }}" {% if u contains '/checklist/' %}class="active"{% endif %}>進度清單</a>
+      <a href="{{ '/about/' | relative_url }}" {% if u contains '/about/' or u contains '/editorial/' %}class="active"{% endif %}>關於</a>
     </nav>
   </div>
 </header>
