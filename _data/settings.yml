@@ -87,10 +87,10 @@
 - id: display
   name: 畫面與顯示
   icon: 🖥️
-  intro: 主機版固定 30 FPS，遊戲內沒有畫質／效能模式，也不能選渲染解析度，所以這裡能調的主要是 HDR 和各種畫面特效。攻略提到主機版內部解析度約 1440p，PS5 Pro 另有 PSSR 升頻與光線追蹤陰影，但同樣鎖 30 FPS。
+  intro: 主機版固定 30 FPS，遊戲內沒有畫質／效能模式，也不能選渲染解析度。畫面（Display）分頁共 13 個選項，分成 DISPLAY 和 VISUAL EFFECTS 兩組；能調的主要是 HDR 和各種畫面特效。每個選項都可以按 Square（□）單獨還原預設，按 Triangle（△）全部還原。
   items:
   - name: HDR（HDR）
-    path: 設定 › 顯示（Display）
+    path: 設定 › 畫面（Display）› DISPLAY
     default: 開
     recommend: 螢幕支援就保持開啟
     why: 開 HDR 對比和色彩會明顯好看，但前提是電視或螢幕本身也有開。不支援的話就當成 SDR 玩。
@@ -101,6 +101,7 @@
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
     - https://allthings.how/?p=360484
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://allthings.how/?p=360655
   - name: HDR 校正（HDR Calibration）
     path: 設定 › 顯示（Display）
     default: Max Brightness 600、Black Levels 50、Paper White 50
@@ -113,7 +114,7 @@
     - https://allthings.how/?p=360484
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
   - name: 動態模糊強度（Motion Blur Strength）
-    path: 設定 › 顯示（Display）› Visual Effects
+    path: 設定 › 畫面（Display）› VISUAL EFFECTS
     default: 3
     recommend: 想要畫面銳利就調到 0～1
     why: 30 FPS 下模糊太重會讓轉鏡頭和開車都比較糊。不過有攻略把它視為純個人喜好，覺得自然就留著也沒問題。
@@ -124,46 +125,85 @@
     - https://fandomwire.com/gta-6-best-settings-ps5-and-xbox/
     - https://www.igeeksblog.com/best-gta-6-settings/
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
   - name: 玩家狀態效果強度／受擊效果強度（Player Status Effects Intensity／Hit Effects Intensity）
     path: 設定 › 顯示（Display）
-    default: 5
-    recommend: 嫌畫面太花可調到 2～3
-    why: 受擊效果包含血濺、子彈擦過、護甲被打中時的畫面邊緣特效。打起來覺得干擾視線就降低一點。
+    default: 5（最大值）
+    recommend: 嫌畫面太花可調到 3
+    why: 這幾種畫面邊緣效果預設都開在最大。受傷、被打中時畫面會閃得很兇，Beebom 的「效能取向」設定建議調到 3，看得比較清楚；想要沉浸感就維持 5。
     platform: 全平台
     consensus: 單一攻略建議
     sources:
     - https://www.igeeksblog.com/best-gta-6-settings/
     - https://allthings.how/?p=360484
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
   - name: 警覺效果強度（Awareness Effects Intensity）
     path: 設定 › 顯示（Display）
-    default: 5
+    default: 5（最大值）
     recommend: 依個人喜好調整
-    why: 這是警察或畫面外威脅出現時的畫面邊緣警示。想要有提示就留著，覺得吵就調低。
+    why: 這是畫面邊緣提醒你「警察或畫面外有威脅」的效果。它其實有提示作用，不建議關太低；Beebom 兩套建議分別是 3 和 5。
     platform: 全平台
     consensus: 依個人喜好
     sources:
     - https://allthings.how/?p=360657
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
   - name: 血腥強度與肢體斷離（Blood & Gore Intensity／Dismemberment）
     path: 設定 › 顯示（Display）› Visual Effects
     recommend: 依個人接受度調整（血量有三段，斷肢是開關）
-    why: 不想看太血腥就在這裡調。純粹口味問題，沒有對錯。
+    why: 純粹看個人接受度。血腥有三段、斷肢是開關。Beebom 的建議是血腥調 Low、斷肢維持開。
     platform: 全平台
     consensus: 依個人喜好
     sources:
     - https://allthings.how/?p=360657
     - https://www.igeeksblog.com/best-gta-6-settings/
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
+    default: 血腥：High（三段的最高）；斷肢：開
   - name: 高對比著色器（High Contrast Shaders）
     path: 設定 › 顯示（Display）› Visual Effects
     recommend: 覺得畫面資訊不好辨識時再開啟
-    why: Rockstar 官方指南有列這項，主要是提升可讀性。來源沒說預設值或實際效果細節，建議自己開來看看。
+    why: Rockstar 官方指南有列這項，主要是提升可讀性。來源沒說預設值或實際效果細節，建議自己開來看看。 Beebom 的兩套建議分別是關（效能取向）和開（畫質取向），所以就依自己的眼睛決定。
     platform: 全平台
     consensus: 依個人喜好
     sources:
     - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
+    - https://beebom.com/best-gta-6-graphics-settings/
+  - name: 安全區域（Safe Zone）
+    path: 設定 › 畫面（Display）› DISPLAY
+    default: 可調整
+    recommend: 介面被電視邊緣切掉時才調
+    why: 有些電視會把畫面邊緣裁掉一點，導致小地圖或字幕被切到。如果你的介面完整看得到，就不用動它。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360655
+  - name: 閃光彈效果（Flashbang）
+    path: 設定 › 畫面（Display）› VISUAL EFFECTS
+    default: Bright（兩個選項的第一個）
+    recommend: 維持 Bright；對強光敏感就改另一個選項
+    why: 這項控制被閃光彈打到時畫面多亮。Beebom 的兩套建議都維持 Bright。如果你對突然的強光很敏感，可以改成另一個比較溫和的選項。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
+  - name: 亮度降低（Brightness Reduction）
+    path: 設定 › 畫面（Display）› VISUAL EFFECTS
+    default: 關
+    recommend: 覺得畫面太亮、刺眼時開啟
+    why: Beebom 的「效能取向」建議關、「畫質取向」建議開，等於沒有標準答案。晚上關燈玩、覺得白天場景太刺眼時再打開就好。
+    platform: 全平台
+    consensus: 依個人喜好
+    sources:
+    - https://allthings.how/?p=360655
+    - https://beebom.com/best-gta-6-graphics-settings/
 - id: combat
   name: 瞄準與戰鬥
   icon: 🎯
@@ -602,20 +642,21 @@
     sources:
     - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
     - https://nerdschalk.com/gta-6-beginner-settings-first-launch-setup/
-- id: console
-  name: 主機系統設定
-  icon: 🎛️
-  intro: 這些是 PS5 系統層級的設定，不會讓你超過 30 FPS，但能讓影像、音效和手把表現更好。本次來源沒有提到 Xbox 的系統設定，所以下面都是 PS5。
+- id: ps5
+  name: PS5 系統設定
+  icon: 🟦
+  intro: 這些是 PS5／PS5 Pro 主機層級的設定，不會讓遊戲超過 30 FPS，但能讓影像、音效和手把表現更好。路徑大多在「設定 › 螢幕與影像」和「設定 › 聲音」。
   items:
   - name: HDR 開關與調整（HDR／Adjust HDR）
     path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
     recommend: HDR 設成「支援時開啟（On When Supported）」，再跑 Adjust HDR
-    why: 不支援 HDR 的遊戲會自動回到一般畫質，比較安全。電視或螢幕連 PS5 的 HDMI 輸入也要記得開 HDR。
+    why: 不支援 HDR 的遊戲會自動回到一般畫質，比較安全。電視或螢幕連 PS5 的 HDMI 輸入也要記得開 HDR。 另外 Beebom 建議設成「永遠開啟（Always On）」，但如果你的電視本身不支援 HDR，開了也沒有效果，建議還是用「支援時開啟」比較保險。
     platform: PS5
     consensus: 多數攻略推薦
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://beebom.com/gta-6-best-ps5-settings/
   - name: 解析度（Resolution）
     path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
     recommend: 設為 Automatic，4K 電視可選 2160p
@@ -625,23 +666,26 @@
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://beebom.com/gta-6-best-ps5-settings/
   - name: VRR（VRR）
     path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
     recommend: 設 Automatic，並開啟 Apply to Unsupported Games
-    why: 30 FPS 偶爾掉幀時，VRR 能減少撕裂、讓畫面順一點。前提是你的電視或螢幕支援。
+    why: PS5 的 VRR 要 40 FPS 以上才會作用，GTA6 鎖 30 FPS，所以實際效果有限；但開著也沒壞處，設 Automatic 讓主機自己判斷就好，除非遇到畫面異常再關。
     platform: PS5
-    consensus: 單一攻略建議
+    consensus: 多數攻略推薦
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+    - https://beebom.com/gta-6-best-ps5-settings/
   - name: 120Hz 輸出（120 Hz Output）
     path: 設定 › 螢幕與視訊 › 視訊輸出（Video Output）
     recommend: 設 Automatic 或開啟
-    why: 開了不代表遊戲會跑 120 FPS，但能讓輸出保持最佳狀態。兩篇攻略寫法略有不同，一篇說開啟、一篇說 Automatic，都是配合顯示器能力。
+    why: 遊戲鎖 30 FPS，開 120Hz 不會更順。設 Automatic 讓主機自己決定；如果出現畫面撕裂，就直接關掉。
     platform: PS5
     consensus: 多數攻略推薦
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://beebom.com/gta-6-best-ps5-settings/
   - name: 3D 音效（3D Audio）
     path: 設定 › 音效（Sound）› 3D Audio（耳機／電視喇叭）
     recommend: 戴耳機就建立個人化 3D 音效設定檔並啟用
@@ -651,6 +695,7 @@
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
+    - https://beebom.com/gta-6-best-ps5-settings/
   - name: 預設遊戲模式（Game Presets）
     path: 設定 › 已儲存資料與遊戲／應用程式設定 › 遊戲預設
     recommend: 維持預設即可
@@ -670,10 +715,97 @@
     sources:
     - https://www.igeeksblog.com/best-ps5-settings-for-gta-6/
     - https://www.player.one/gta-6-confirms-high-contrast-shaders-camera-comfort-settings-theyre-spread-across-different-164539
+  - name: ALLM（自動低延遲模式）
+    path: 設定 › 螢幕與影像 › 影像輸出
+    recommend: 設為自動（Automatic）
+    why: ALLM 會讓電視在開遊戲時自動切到遊戲模式，減少電視的畫面處理和延遲。
+    platform: PS5
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-ps5-settings/
+  - name: PSSR 增強畫質（Enhanced PSSR Image Quality）
+    recommend: 設為自動（Automatic）
+    why: 這是 PS5 Pro 專屬的升頻功能，GTA6 在 PS5 Pro 上會用 PSSR 提升畫質。支援的話設自動即可。
+    platform: PS5 Pro
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/best-gta-6-graphics-settings/
+- id: xbox
+  name: Xbox 系統設定
+  icon: 🟩
+  intro: GTA6 在 Xbox 商店有「Optimized for Xbox Series X|S」標章，主機的進階影像功能會被用上。以下設定大多在「設定 › 一般 › 電視與顯示選項」，一樣不會讓遊戲超過 30 FPS。
+  items:
+  - name: 先檢查電視支援度（4K TV Details）
+    path: 設定 › 一般 › 電視與顯示選項 › 4K 電視詳細資料
+    recommend: 確認出現一排綠色勾勾
+    why: 這是最快知道你的電視和 HDMI 埠撐不撐得起主機進階功能的方法。Xbox 的進階功能需要 HDMI 2.1，有些電視只有部分 HDMI 埠支援，記得把最好的那個埠留給 Xbox。
+    platform: Xbox
+    consensus: 單一攻略建議
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+  - name: 解析度（Resolution）
+    path: 設定 › 一般 › 電視與顯示選項
+    recommend: Series X：4K UHD（電視支援的話）；Series S：1080p
+    why: Series X 可以跑 4K，電視支援就優先用 4K。Beebom 認為 Series S 跑 4K 不太順，建議用 1080p。
+    platform: Xbox
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-xbox-settings/
+  - name: 允許可變重新整理率（Allow variable refresh rate）
+    path: 設定 › 一般 › 電視與顯示選項 › 影像模式
+    recommend: 勾選
+    why: VRR 讓電視配合主機輸出的幀數調整更新率，可以減少卡頓和畫面撕裂。遊戲雖然鎖 30 FPS，開著還是比較穩。
+    platform: Xbox
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+    - https://beebom.com/gta-6-best-xbox-settings/
+  - name: 允許自動低延遲模式（Allow auto low latency mode）
+    path: 設定 › 一般 › 電視與顯示選項 › 影像模式
+    recommend: 勾選
+    why: ALLM 會讓電視自動切換到遊戲模式，減少電視的畫面後製處理，按下按鍵到畫面反應的延遲會變短。
+    platform: Xbox
+    consensus: 單一攻略建議
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+  - name: 允許 HDR10 與遊戲 HDR 校正（Allow HDR10／Calibrate HDR for Games）
+    path: 設定 › 一般 › 電視與顯示選項 › 影像模式
+    recommend: 勾選 HDR10，再跑一次「校正遊戲的 HDR」
+    why: 主機端先校正好，再進遊戲跑一次 HDR 校正，亮部和暗部的細節才都看得到。電視不支援 HDR 就關掉。
+    platform: Xbox
+    consensus: 多數攻略推薦
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+    - https://beebom.com/gta-6-best-xbox-settings/
+  - name: Dolby Vision 遊戲模式
+    path: 設定 › 一般 › 電視與顯示選項 › 影像模式
+    recommend: 電視支援 Dolby Vision 就開啟
+    why: Series X 和 S 都支援 Dolby Vision 遊戲，搭配 VRR 和 ALLM 效果最好。Engadget 報導 GTA6 上市就支援 Dolby Vision 與 Dolby Atmos，但目前只看到這一個來源。
+    platform: Xbox
+    consensus: 單一攻略建議
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+  - name: 空間音效（360 Spatial Sound／Dolby Atmos）
+    path: 設定 › 一般 › 音量與音訊輸出
+    recommend: 戴耳機或有支援的音響就開啟空間音效
+    why: GTA6 的音樂和環境音很有份量，開空間音效聽得出方向感。Beebom 建議開啟 360 Spatial Sound；Engadget 則提到 GTA6 支援 Dolby Atmos。
+    platform: Xbox
+    consensus: 多數攻略推薦
+    sources:
+    - https://beebom.com/gta-6-best-xbox-settings/
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
+  - name: 安裝位置（內建 SSD 或擴充卡）
+    path: 設定 › 儲存空間
+    recommend: 一定要裝在內建 SSD 或官方擴充卡
+    why: 針對 Series X|S 優化的遊戲只能從內建 SSD 或官方擴充卡執行，外接 USB 硬碟只能存放、不能玩。GTA6 約 212 GB，Series S 最小只有 512 GB，記得先清出空間。
+    platform: Xbox
+    consensus: 單一攻略建議
+    sources:
+    - https://www.engadget.com/2320713/xbox-series-x-s-settings-change-before-playing-gta-6/
 - id: tv
   name: 電視設定
   icon: 📺
-  intro: 電視或螢幕端沒設對，主機端調再多也沒用。來源只有簡單提到幾項，下面是有寫到的。
+  intro: 電視或螢幕端沒設對，主機端調再多也沒用。PS5 和 Xbox 都適用。
   items:
   - name: 遊戲模式（Game Mode）
     recommend: 開啟
@@ -697,3 +829,19 @@
     consensus: 單一攻略建議
     sources:
     - https://fandomwire.com/ps5-settings-you-should-change-for-best-gta-6-experience/
+  - name: 動態補償／動態平滑（Motion Smoothing）
+    recommend: 關閉
+    why: 電視的補幀功能會讓畫面看起來「假假的」，還會增加延遲。Beebom 的 PS5 和 Xbox 建議都是關閉。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-ps5-settings/
+    - https://beebom.com/gta-6-best-xbox-settings/
+  - name: HGiG（HDR 遊戲色調對應）
+    recommend: 電視支援就開啟
+    why: HGiG 讓電視不要自己亂調 HDR 亮度，交給主機和遊戲的 HDR 校正決定，畫面會比較準確。
+    platform: 全平台
+    consensus: 單一攻略建議
+    sources:
+    - https://beebom.com/gta-6-best-ps5-settings/
+    - https://beebom.com/gta-6-best-xbox-settings/
