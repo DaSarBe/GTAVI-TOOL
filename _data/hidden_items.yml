@@ -1110,7 +1110,7 @@
   subtype: 機車
   region: Vice Beach
   approx: true
-  location: GTABase 的位置截圖標在 Vice Beach 公園北側；文字說明則是在發電廠（T.H. Power Station）經歷一段「奇怪的經歷」後取得。推測發電廠是觸發地點、機車出現在 Vice Beach，請以示範影片為準。致敬 PS2 版《罪惡城》的彩蛋。
+  location: GTABase 的位置截圖標在 Vice Beach 公園北側；文字說明則是在發電廠（T.H. Power Station）經歷一段「奇怪的經歷」後取得。推測發電廠是觸發地點、機車出現在 Vice Beach，請以示範影片為準。致敬 PS2 版《罪惡城》的彩蛋。VGC 與 80.lv 報導有 YouTuber 解出 Vice City 時光倒流彩蛋：傳送門通往 1980 年代風格的 Vice City，完成後獲得 Tommy 的襯衫與機車，應與此項相關（報導未提供步驟與座標）。
   puzzle: true
   steps:
   - 這是《罪惡城》彩蛋：機車有 1980 年代風格塗裝，有影片稱還能拿到 Tommy 的襯衫。
@@ -1122,6 +1122,8 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber
+  - https://www.videogameschronicle.com/news/one-of-gta-6s-most-elaborate-easter-eggs-has-been-solved/
+  - https://80.lv/articles/gta-6-player-discovers-easter-egg-that-lets-you-travel-back-in-time
 - id: v-hung-carbon-rs
   x: 1714
   y: 1381
