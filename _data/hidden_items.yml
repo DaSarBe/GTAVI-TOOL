@@ -7,7 +7,7 @@
 #   subtype:   例如 手槍、步槍、跑車、機車、船、飛機
 #   region:    地區（Vice City、Leonida Keys、Grassrivers、Port Gellhorn、Ambrosia、Mount Kalaga）
 #   x, y:      在底圖上的像素座標（左上角為 0,0）
-#   approx:    true = 依文字描述放的大約位置，尚未實地確認
+#   approx:    true = 尚未精準對位（依文字描述放置，或對位誤差可能超過一個街區）；false = 已對照位置截圖精準對位
 #   location:  位置描述
 #   puzzle:    true = 需要解謎／闖關
 #   steps:     解鎖流程（每步一行）
@@ -18,31 +18,30 @@
 # 座標依官方地圖上的地名標示放置，approx: true 代表尚未在遊戲內實地核對。
 
 - id: w-assassin-nipper
-  x: 1048
-  y: 3292
+  x: 1045
+  y: 3295
   name: Assassin Nipper .38
   type: weapon
   subtype: 手槍（特殊版本）
   region: Permit Keys
-  approx: true
+  approx: false
   location: Permit Keys 東南邊緣、Mile Zero Air Station 東邊，沙灘上擱淺的一艘破船（間諜船）。
   puzzle: true
   steps:
-    - 從 Key Lento 搭船或水上摩托車往西南，前往 Permit Keys 東南邊緣的小島。
-    - 找到擱淺的破船，這把槍是「間諜船謎題」的一部分。
-    - 爬上船，打開甲板地板上的小艙口就能拿到。
-    - 謎題的完整步驟建議直接看示範影片。
-  video: "https://www.youtube.com/watch?v=Ce47LOQauQY"
-  video_title: "GTA 6 Secret SILENCED PISTOL Location! (Assassin Nipper .38)"
+  - 從 Key Lento 搭船或水上摩托車往西南，前往 Permit Keys 東南邊緣的小島。
+  - 找到擱淺的破船，這把槍是「間諜船謎題」的一部分。
+  - 爬上船，打開甲板地板上的小艙口就能拿到。
+  - 謎題的完整步驟建議直接看示範影片。
+  video: https://www.youtube.com/watch?v=Ce47LOQauQY
+  video_title: GTA 6 Secret SILENCED PISTOL Location! (Assassin Nipper .38)
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/assassin-nipper-38
-    - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/
-    - https://beebom.com/gta-6-secret-silenced-pistol-location/
-
+  - https://www.gtabase.com/gta-6/weapons/assassin-nipper-38
+  - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/
+  - https://beebom.com/gta-6-secret-silenced-pistol-location/
 - id: w-smuggler-gorse
-  x: 1000
-  y: 3155
+  x: 949
+  y: 3147
   name: Smuggler Gorse 425
   type: weapon
   subtype: 霰彈槍（特殊版本）
@@ -51,62 +50,59 @@
   location: Mile Zero Air Station 東邊、Permit Keys 的一座小島，沖上岸的廢棄走私船裡。
   puzzle: false
   steps:
-    - 搭船前往 Mile Zero Air Station 東邊的 Permit Keys 小島群。
-    - 找到沖上岸的廢棄走私船，武器就在船上。
-    - 可以跟 Assassin Nipper .38 一趟一起拿。
-  video: "https://www.youtube.com/watch?v=3k8sMtkPL00"
-  video_title: "GTA 6 Unique Weapons: Smuggler's Gorse 425 Shotgun Location"
+  - 搭船前往 Mile Zero Air Station 東邊的 Permit Keys 小島群。
+  - 找到沖上岸的廢棄走私船，武器就在船上。
+  - 可以跟 Assassin Nipper .38 一趟一起拿。
+  video: https://www.youtube.com/watch?v=3k8sMtkPL00
+  video_title: 'GTA 6 Unique Weapons: Smuggler''s Gorse 425 Shotgun Location'
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425
-    - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/
-    - https://www.noobfeed.com/articles/gta-6-early-game-guns
-
+  - https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425
+  - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-assassin-pistol-smuggler-shotgun-locations/
+  - https://www.noobfeed.com/articles/gta-6-early-game-guns
 - id: w-blackeagle-m306
-  x: 1650
-  y: 1937
+  x: 1618
+  y: 1792
   name: Black Eagle Import M306 TMR
   type: weapon
   subtype: 戰術步槍（特殊版本，不能改裝）
   region: Balsero
-  approx: true
+  approx: false
   location: Balsero 的 Black Eagle 倉庫，就在 Black Eagle 槍店（Ammu-Nation）旁邊。
   puzzle: true
   steps:
-    - 這把只有 Lucia 拿得到，先切換成 Lucia。
-    - 從倉庫的車庫入口進去。
-    - 走到貨車後面那扇有柵欄的門。
-    - 左轉，從箱子和鐵絲網牆中間的縫隙鑽進去，就能拿到步槍。
-  video: "https://www.youtube.com/watch?v=qMgbLOqXybc"
-  video_title: "GTA 6 Black Eagle Import M306 TMR Unique Weapon Location"
+  - 這把只有 Lucia 拿得到，先切換成 Lucia。
+  - 從倉庫的車庫入口進去。
+  - 走到貨車後面那扇有柵欄的門。
+  - 左轉，從箱子和鐵絲網牆中間的縫隙鑽進去，就能拿到步槍。
+  video: https://www.youtube.com/watch?v=qMgbLOqXybc
+  video_title: GTA 6 Black Eagle Import M306 TMR Unique Weapon Location
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr
-    - https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/
-
+  - https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr
+  - https://beebom.com/gta-6-secret-silenced-m306-tmr-rifle/
 - id: w-blackeagle-kalinga
-  x: 1664
-  y: 1942
+  x: 1608
+  y: 1786
   name: Black Eagle Import Kalinga
   type: weapon
   subtype: 手槍（Kalinga .50 特殊版本，不能改裝）
   region: Balsero
-  approx: true
+  approx: false
   location: 同一座 Black Eagle 倉庫，前方角落辦公室裡的保險箱。
   puzzle: true
   steps:
-    - 前往 Balsero 的 Black Eagle 倉庫，找到前方角落的辦公室（門上有密碼鎖）。
-    - 查看辦公室電腦的登入畫面，上面會顯示密碼。
-    - 用密碼開門、打開保險箱，免費拿到手槍。
-    - 提醒：有攻略說 GTA6 部分保險箱密碼是隨機的，請以你遊戲裡電腦畫面上的數字為準。
-  video: "https://www.youtube.com/watch?v=OS1LzjkB5U4"
-  video_title: "GTA 6 Black Eagle Import Kalinga: Black Eagle Warehouse Safe Code"
+  - 前往 Balsero 的 Black Eagle 倉庫，找到前方角落的辦公室（門上有密碼鎖）。
+  - 查看辦公室電腦的登入畫面，上面會顯示密碼。
+  - 用密碼開門、打開保險箱，免費拿到手槍。
+  - 提醒：有攻略說 GTA6 部分保險箱密碼是隨機的，請以你遊戲裡電腦畫面上的數字為準。
+  video: https://www.youtube.com/watch?v=OS1LzjkB5U4
+  video_title: 'GTA 6 Black Eagle Import Kalinga: Black Eagle Warehouse Safe Code'
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/black-eagle-import-kalinga
-    - https://www.powerpyx.com/?p=373620
-    - https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/
-
+  - https://www.gtabase.com/gta-6/weapons/black-eagle-import-kalinga
+  - https://www.powerpyx.com/?p=373620
+  - https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/
 - id: w-sm69-keylento
   x: 1620
   y: 3170
@@ -118,19 +114,18 @@
   location: Key Lento，Nifty Threads Island Wear 服飾店上方，右側那座塔（無線電塔）的頂端。
   puzzle: false
   steps:
-    - 前往 Key Lento 的 Nifty Threads Island Wear。
-    - 從圍欄爬上右側的塔。
-    - 塔頂可以免費拿到，附 5 發子彈。
-    - 不想爬的話，也可以在擴充版槍店花 $1,850 購買。
-  video: "https://www.youtube.com/watch?v=fxRygI09bn8"
-  video_title: "How to Get a FREE SNIPER in GTA 6! (Secret Key Lento Tower Location)"
+  - 前往 Key Lento 的 Nifty Threads Island Wear。
+  - 從圍欄爬上右側的塔。
+  - 塔頂可以免費拿到，附 5 發子彈。
+  - 不想爬的話，也可以在擴充版槍店花 $1,850 購買。
+  video: https://www.youtube.com/watch?v=fxRygI09bn8
+  video_title: How to Get a FREE SNIPER in GTA 6! (Secret Key Lento Tower Location)
   status: 單一來源（另有示範影片）
   sources:
-    - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-sniper-location/
-
+  - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-sniper-location/
 - id: w-cruel-huntsman-sm69
-  x: 1459
-  y: 2791
+  x: 1411
+  y: 2815
   name: Cruel Huntsman's SM-69
   type: weapon
   subtype: 狙擊槍（特殊版本）
@@ -139,17 +134,16 @@
   location: Pelican Valley 沼澤的獵人小屋，兩棟建築之間的木棧道上，旁邊有鱷魚屍體。
   puzzle: false
   steps:
-    - 前往 Pelican Valley 沼澤的獵人小屋。
-    - 在兩棟建築之間的木棧道上找到狙擊槍（旁邊有鱷魚屍體）。
-  video: "https://www.youtube.com/watch?v=JiOGBTMbKyc"
-  video_title: "How To Find The Cruel Huntsman SM-69 Sniper Rifle In GTA 6"
+  - 前往 Pelican Valley 沼澤的獵人小屋。
+  - 在兩棟建築之間的木棧道上找到狙擊槍（旁邊有鱷魚屍體）。
+  video: https://www.youtube.com/watch?v=JiOGBTMbKyc
+  video_title: How To Find The Cruel Huntsman SM-69 Sniper Rifle In GTA 6
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69
-
+  - https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69
 - id: w-crabshack-vf5
-  x: 1417
-  y: 2847
+  x: 1340
+  y: 2815
   name: Crabshack VF5
   type: weapon
   subtype: 衝鋒槍（特殊版本，不能改裝）
@@ -158,19 +152,18 @@
   location: Pelican Valley 的廢棄研究站，船屋裡。船屋的門要從木棧道那側輸入密碼打開。
   puzzle: true
   steps:
-    - 前往 Pelican Valley 的廢棄研究站（Abandoned Research Outpost）。
-    - 走木棧道到船屋門口，門上有密碼鎖。
-    - 密碼要在研究站裡找，文字攻略沒寫出具體位置，請看示範影片。有影片標題提到「巨型螃蟹彩蛋」，可能跟謎題有關。
-    - 開門進船屋就能拿到衝鋒槍。
-  video: "https://www.youtube.com/watch?v=gcEeJaT-ibU"
-  video_title: "GTA 6 Monster Crab Easter Egg - How To Get The Secret Crabshack SMG"
+  - 前往 Pelican Valley 的廢棄研究站（Abandoned Research Outpost）。
+  - 走木棧道到船屋門口，門上有密碼鎖。
+  - 密碼要在研究站裡找，文字攻略沒寫出具體位置，請看示範影片。有影片標題提到「巨型螃蟹彩蛋」，可能跟謎題有關。
+  - 開門進船屋就能拿到衝鋒槍。
+  video: https://www.youtube.com/watch?v=gcEeJaT-ibU
+  video_title: GTA 6 Monster Crab Easter Egg - How To Get The Secret Crabshack SMG
   status: 單一來源（另有示範影片）
   sources:
-    - https://www.gtabase.com/gta-6/weapons/crabshack-vf5
-
+  - https://www.gtabase.com/gta-6/weapons/crabshack-vf5
 - id: w-kingfishers-w22
-  x: 1501
-  y: 2707
+  x: 1237
+  y: 2878
   name: Kingfishers W-22
   type: weapon
   subtype: 小型獵槍（特殊版本）
@@ -179,41 +172,39 @@
   location: Hamlet 西南方的 Wetman Bay 沼澤，「Fishing Shacks」非法行動的地點。
   puzzle: true
   steps:
-    - 前往 Hamlet 西南方的 Wetman Bay 沼澤。
-    - 進行「Fishing Shacks」非法行動（Illegal Operation）。
-    - 在行動中搜刮就能拿到這把槍。
-  video: "https://www.youtube.com/watch?v=fcoIAqKoDZ8"
-  video_title: "How to Get the SECRET KINGFISHER W-22 LEGENDARY RIFLE in GTA 6"
+  - 前往 Hamlet 西南方的 Wetman Bay 沼澤。
+  - 進行「Fishing Shacks」非法行動（Illegal Operation）。
+  - 在行動中搜刮就能拿到這把槍。
+  video: https://www.youtube.com/watch?v=fcoIAqKoDZ8
+  video_title: How to Get the SECRET KINGFISHER W-22 LEGENDARY RIFLE in GTA 6
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/kingfishers-w-22
-    - https://www.noobfeed.com/articles/gta-6-early-game-guns
-
+  - https://www.gtabase.com/gta-6/weapons/kingfishers-w-22
+  - https://www.noobfeed.com/articles/gta-6-early-game-guns
 - id: w-hunters-laird
-  x: 1487
-  y: 2679
+  x: 1555
+  y: 2784
   name: Hunter's Laird 350
   type: weapon
   subtype: 狙擊槍（特殊版本，不能改裝）
   region: Grassrivers
-  approx: true
+  approx: false
   location: Hamlet 西南方的 Grassrivers 沼澤，獵人隨機事件。
   puzzle: true
   steps:
-    - 在 Hamlet 西南方的 Grassrivers 沼澤一帶遊蕩，會遇到兩名獵人的隨機事件。
-    - 幫忙把受傷的獵人送到醫院。
-    - 完成後就能拿到這把狙擊槍。
-    - 提醒：隨機事件不一定會馬上出現；有影片稱這把槍可能會錯過，建議早點去。
-  video: "https://www.youtube.com/watch?v=91rcA4zjg74"
-  video_title: "GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350"
+  - 在 Hamlet 西南方的 Grassrivers 沼澤一帶遊蕩，會遇到兩名獵人的隨機事件。
+  - 幫忙把受傷的獵人送到醫院。
+  - 完成後就能拿到這把狙擊槍。
+  - 提醒：隨機事件不一定會馬上出現；有影片稱這把槍可能會錯過，建議早點去。
+  video: https://www.youtube.com/watch?v=91rcA4zjg74
+  video_title: GTA 6 - Where to Find the Legendary Sniper Rifle / Hunter's Laird 350
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/hunters-laird-350
-    - https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/
-
+  - https://www.gtabase.com/gta-6/weapons/hunters-laird-350
+  - https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/
 - id: w-marabunta-hobo
-  x: 1571
-  y: 2637
+  x: 1604
+  y: 2727
   name: Marabunta Grande Hobo
   type: weapon
   subtype: 雙管鋸短霰彈槍（特殊版本，不能改裝）
@@ -222,40 +213,38 @@
   location: Hamlet 當鋪後面的倉庫裡。
   puzzle: false
   steps:
-    - 前往 Hamlet 的當鋪。
-    - 繞到當鋪後面的倉庫，進去就能找到。
-  video: "https://www.youtube.com/watch?v=4rj_NCb4XTY"
-  video_title: "GTA 6 Marabunta Grande Hobo Legendary Shotgun Location"
+  - 前往 Hamlet 的當鋪。
+  - 繞到當鋪後面的倉庫，進去就能找到。
+  video: https://www.youtube.com/watch?v=4rj_NCb4XTY
+  video_title: GTA 6 Marabunta Grande Hobo Legendary Shotgun Location
   status: 已確認
   sources:
-    - https://www.gtabase.com/gta-6/weapons/marabunta-grande-hobo
-    - https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/
-
+  - https://www.gtabase.com/gta-6/weapons/marabunta-grande-hobo
+  - https://gamesfuze.com/guides/how-to-get-legendary-weapons-in-gta-6-early/
 - id: v-paul-walker-eclipse
-  x: 2181
-  y: 1850
+  x: 2164
+  y: 1839
   name: Maibatsu '97 Penumbra FF
   name_zh: Paul Walker 致敬車
   type: vehicle
   subtype: 跑車（彩蛋車）
   region: Vespucci Island
-  approx: true
+  approx: false
   location: Vice City 的 Vespucci Island，一棟別墅的車庫裡。綠色車身，致敬《玩命關頭》第一集 Brian O'Conner 的 1995 Mitsubishi Eclipse。
   puzzle: false
   steps:
-    - 開放自由行動後就能去，不用等後期章節。
-    - 前往 Vespucci Island 的別墅，進入後破門闖進車庫。
-    - 把車開走，之後可以登記成自己的車。
-    - 彩蛋：打開後車廂會有蛇跳出來攻擊你，致敬《玩具總動員》胡迪的台詞「我的靴子裡有條蛇」（英文的 boot 也是後車廂的意思）。
-  video: "https://www.youtube.com/watch?v=JPnJPuH4N6Q"
-  video_title: "GTA 6 - Fast and Furious Car Location (Paul Walker's Eclipse) Location Guide | IGN"
+  - 開放自由行動後就能去，不用等後期章節。
+  - 前往 Vespucci Island 的別墅，進入後破門闖進車庫。
+  - 把車開走，之後可以登記成自己的車。
+  - 彩蛋：打開後車廂會有蛇跳出來攻擊你，致敬《玩具總動員》胡迪的台詞「我的靴子裡有條蛇」（英文的 boot 也是後車廂的意思）。
+  video: https://www.youtube.com/watch?v=JPnJPuH4N6Q
+  video_title: GTA 6 - Fast and Furious Car Location (Paul Walker's Eclipse) Location Guide | IGN
   status: 已確認
   sources:
-    - https://insider-gaming.com/paul-walker-gta-6-easter-egg/
-    - https://www.gfinityesports.com/article/gta-6-how-to-find-the-fast-furious-1995-mitsubishi-eclipse
-    - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-paul-walker-car-location-how-to-get/
-    - https://www.bgr.com/2322463/gta-6-hidden-fast-and-furious-paul-walker-car/
-
+  - https://insider-gaming.com/paul-walker-gta-6-easter-egg/
+  - https://www.gfinityesports.com/article/gta-6-how-to-find-the-fast-furious-1995-mitsubishi-eclipse
+  - https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-paul-walker-car-location-how-to-get/
+  - https://www.bgr.com/2322463/gta-6-hidden-fast-and-furious-paul-walker-car/
 - id: v-p996-lazer
   x: 790
   y: 3170
@@ -268,19 +257,18 @@
   location: Leonida 西南方的 Mile Zero Air Station 軍事基地，基地北半部的機場和機庫。
   puzzle: true
   steps:
-    - 完成 Jason 的第一個任務後就能前往（第一章）。
-    - 進入基地有三種方式：從東南側的特技跳台飛進圍牆內（最不容易爆發槍戰）、從東側大門硬闖，或直接開進去（進入禁區就會被通緝）。
-    - 到基地北半部的機庫找到 P-996 Lazer，下車後抓住駕駛艙旁的邊緣爬進去。
-    - 起飛後會被高星通緝（有攻略說 4～5 星，最高到 6 星），飛低一點比較不容易被發現。
-  video: "https://www.youtube.com/watch?v=4HCd052lpnA"
-  video_title: "GTA 6: You Can Steal a Fighter Jet in Chapter 1 (But Probably Shouldn't) | IGN"
+  - 完成 Jason 的第一個任務後就能前往（第一章）。
+  - 進入基地有三種方式：從東南側的特技跳台飛進圍牆內（最不容易爆發槍戰）、從東側大門硬闖，或直接開進去（進入禁區就會被通緝）。
+  - 到基地北半部的機庫找到 P-996 Lazer，下車後抓住駕駛艙旁的邊緣爬進去。
+  - 起飛後會被高星通緝（有攻略說 4～5 星，最高到 6 星），飛低一點比較不容易被發現。
+  video: https://www.youtube.com/watch?v=4HCd052lpnA
+  video_title: 'GTA 6: You Can Steal a Fighter Jet in Chapter 1 (But Probably Shouldn''t) | IGN'
   status: 已確認
   sources:
-    - https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/
-    - https://beebom.com/how-to-get-jets-in-gta-6/
-    - https://slashgear.com/2321327/gta-6-how-to-steal-fighter-jet-from-military-base-location/
-    - https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/
-
+  - https://www.destructoid.com/how-to-steal-a-fighter-jet-from-the-military-base-in-gta-6/
+  - https://beebom.com/how-to-get-jets-in-gta-6/
+  - https://slashgear.com/2321327/gta-6-how-to-steal-fighter-jet-from-military-base-location/
+  - https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/
 - id: w-buntosaurus-bat
   x: 1243
   y: 1318
@@ -299,7 +287,6 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/buntosaurus-bat
-
 - id: w-candy-suxxx-bat
   x: 1850
   y: 2524
@@ -316,10 +303,9 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/candy-suxxx-bat
-
 - id: w-cargo-hl38
-  x: 2240
-  y: 2140
+  x: 2224
+  y: 2126
   name: Cargo H&L .38
   type: weapon
   subtype: 手槍（特殊版本）
@@ -337,10 +323,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/cargo-h-l-38
-
 - id: w-cockroach-556
-  x: 1890
-  y: 2287
+  x: 1882
+  y: 2237
   name: Cockroach Xtreme 556
   type: weapon
   subtype: 突擊步槍（特殊版本）
@@ -357,10 +342,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/cockroach-xtreme-556
-
 - id: w-conspiracist-type9
-  x: 1625
-  y: 1950
+  x: 1618
+  y: 1852
   name: Conspiracist Type 9
   type: weapon
   subtype: 衝鋒槍（特殊版本）
@@ -377,15 +361,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/conspiracist-type-9
-
 - id: w-copperheads-w14
-  x: 1930
-  y: 790
+  x: 1905
+  y: 796
   name: Copperheads W-14
   type: weapon
   subtype: 步槍（特殊版本）
   region: Millport
-  approx: true
+  approx: false
   location: Millport 東北方的港口，一個裝滿運動用品的黃色貨櫃裡。
   puzzle: true
   steps:
@@ -397,10 +380,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/copperheads-w-14
-
 - id: w-couch-potato
-  x: 880
-  y: 1400
+  x: 878
+  y: 1396
   name: Couch Potato Mustang .357
   type: weapon
   subtype: 左輪手槍（特殊版本）
@@ -417,15 +399,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/couch-potato-mustang-357
-
 - id: w-cursed-knife
-  x: 2240
-  y: 950
+  x: 2238
+  y: 905
   name: Cursed Knife
   type: weapon
   subtype: 近戰（刀）
   region: Little Hardin Island
-  approx: true
+  approx: false
   location: Little Hardin Island 東端外海的海底，一艘沉沒的小船裡。是「幽靈船」彩蛋的獎勵。
   puzzle: true
   steps:
@@ -437,7 +418,6 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/cursed-knife
-
 - id: w-deadringer-1922
   x: 1580
   y: 585
@@ -456,7 +436,6 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/deadringer-1922
-
 - id: w-money-bag-1922
   x: 1594
   y: 590
@@ -475,10 +454,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/money-bag-1922
-
 - id: w-dirty-drifter
-  x: 1330
-  y: 520
+  x: 1350
+  y: 516
   name: Dirty Drifter
   type: weapon
   subtype: 霰彈槍（特殊版本）
@@ -494,10 +472,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/dirty-drifter
-
 - id: w-double-cross-vatra
-  x: 840
-  y: 2470
+  x: 744
+  y: 2517
   name: Double Cross Vatra
   type: weapon
   subtype: 衝鋒槍（特殊版本）
@@ -514,15 +491,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/double-cross-vatra
-
 - id: w-drug-mule-kz59
-  x: 640
-  y: 3140
+  x: 694
+  y: 3045
   name: Drug Mule KZ-59
   type: weapon
   subtype: 突擊步槍（特殊版本）
   region: Riquezas Keys
-  approx: true
+  approx: false
   location: Mile Zero Air Station 西北方、Riquezas Keys 北岸外海，一艘沉沒快艇的下方。海面有漂浮的包裹做標記。
   puzzle: false
   steps:
@@ -533,10 +509,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59
-
 - id: w-explorers-knife
-  x: 1260
-  y: 1590
+  x: 1227
+  y: 1583
   name: Explorer's Knife
   type: weapon
   subtype: 近戰（刀）
@@ -553,10 +528,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/explorers-knife
-
 - id: w-fib-sm69
-  x: 2380
-  y: 1860
+  x: 2375
+  y: 1645
   name: FIB SM-69
   type: weapon
   subtype: 狙擊槍（特殊版本）
@@ -570,15 +544,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/fib-sm-69
-
 - id: w-iaa-sms01
-  x: 2338
-  y: 1688
+  x: 2343
+  y: 1589
   name: IAA SMS-01
   type: weapon
   subtype: 衝鋒槍（特殊版本）
   region: Washington Beach
-  approx: true
+  approx: false
   location: Washington Beach、Northside Ave 上 Aichi Condominiums 的屋頂最高處。
   puzzle: true
   steps:
@@ -587,10 +560,9 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/iaa-sms-01
-
 - id: w-internal-affairs-ffsr
-  x: 2356
-  y: 1702
+  x: 2350
+  y: 1605
   name: Internal Affairs FF-SR
   type: weapon
   subtype: 步槍（特殊版本）
@@ -604,15 +576,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr
-
 - id: w-little-friend-w10
-  x: 2356
-  y: 2006
+  x: 2405
+  y: 1992
   name: Little Friend W-10
   type: weapon
   subtype: 衝鋒槍（特殊版本）
   region: Ocean Beach
-  approx: true
+  approx: false
   location: Ocean Beach、Shore Drive 旁 Sunlite Motel 的二樓房間（從紅色遮陽篷下的樓梯上去）。致敬《疤面煞星》的彩蛋。
   puzzle: true
   steps:
@@ -625,15 +596,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/little-friend-w-10
-
 - id: w-lyles-hl38
-  x: 1380
-  y: 600
+  x: 1331
+  y: 546
   name: Lyle's H&L .38
   type: weapon
   subtype: 手槍（特殊版本）
   region: Bonanza
-  approx: true
+  approx: false
   location: Bonanza 一條道路盡頭的老穀倉，裡面一輛車的後車廂。
   puzzle: false
   steps:
@@ -645,7 +615,6 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/lyles-h-l-38
-
 - id: w-marthas-1922
   x: 1446
   y: 650
@@ -665,15 +634,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/marthas-1922
-
 - id: w-mercenary-lmg6
-  x: 2216
-  y: 2108
+  x: 2224
+  y: 2112
   name: Mercenary LMG 6
   type: weapon
   subtype: 輕機槍（特殊版本）
   region: Port Vice City
-  approx: true
+  approx: false
   location: Port Vice City 貨櫃區北邊，一個黃色 Scoop 貨櫃裡。
   puzzle: true
   steps:
@@ -685,10 +653,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/mercenary-lmg-6
-
 - id: w-redneck-w22
-  x: 1470
-  y: 620
+  x: 1362
+  y: 699
   name: Redneck W-22
   type: weapon
   subtype: 小型獵槍（特殊版本）
@@ -704,15 +671,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/redneck-w-22
-
 - id: w-shark-knife
-  x: 1480
-  y: 440
+  x: 1453
+  y: 390
   name: Shark Knife
   type: weapon
   subtype: 近戰（刀）
   region: Saint Attaway Islands
-  approx: true
+  approx: false
   location: Saint Attaway Islands 北邊的海底峽谷，插在鯊魚籠旁邊的地上。
   puzzle: false
   steps:
@@ -723,15 +689,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/shark-knife
-
 - id: w-soldiers-knife
-  x: 840
+  x: 848
   y: 2380
   name: Soldier's Combat Knife
   type: weapon
   subtype: 近戰（刀）
   region: Bobcat Bight
-  approx: true
+  approx: false
   location: Bobcat Bight 與 Bobcat Key 之間的西岸，一輛半沉的坦克艙口裡。
   puzzle: false
   steps:
@@ -742,15 +707,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/soldiers-combat-knife
-
 - id: w-stoner-k17
-  x: 1550
-  y: 1320
+  x: 1544
+  y: 1240
   name: Stoner K17 MCD
   type: weapon
   subtype: 步槍（特殊版本）
   region: Ambrosia
-  approx: true
+  approx: false
   location: Ambrosia 北邊 US-35 公路旁的 Big Day Motel，115 號房床右邊的床頭櫃上。
   puzzle: false
   steps:
@@ -759,15 +723,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/stoner-k17-mcd
-
 - id: w-swamp-bait-akulus
-  x: 1468
-  y: 2715
+  x: 1412
+  y: 2813
   name: Swamp Bait Akulus
   type: weapon
   subtype: 重型左輪（特殊版本）
   region: Grassrivers
-  approx: true
+  approx: false
   location: Hamlet 西南方的沼澤，較大那棟水邊建築的地板上。
   puzzle: false
   steps:
@@ -778,10 +741,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/swamp-bait-akulus
-
 - id: w-tallaloko-knife
-  x: 1730
-  y: 784
+  x: 1708
+  y: 775
   name: Tallaloko Knife
   type: weapon
   subtype: 近戰（刀）
@@ -798,15 +760,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/tallaloko-knife
-
 - id: w-patriarch-drx
-  x: 1505
-  y: 835
+  x: 1522
+  y: 862
   name: The Patriarch DRX
   type: weapon
   subtype: 步槍（特殊版本）
   region: Mount Kalaga
-  approx: true
+  approx: false
   location: Kalaga Reservoir 西南側的水下，一輛沉車旁邊。
   puzzle: false
   steps:
@@ -815,15 +776,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/weapons/the-patriarch-drx
-
 - id: w-turnt-nipper
-  x: 760
-  y: 2255
+  x: 707
+  y: 2195
   name: Turnt Nipper .38
   type: weapon
   subtype: 手槍（特殊版本）
   region: Bobcat Bight
-  approx: true
+  approx: false
   location: Bobcat Bight，Bobcat Bay 北端，一架卡在樹上的墜毀動力三角翼座位上。
   puzzle: false
   steps:
@@ -834,15 +794,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/turnt-nipper-38
-
 - id: w-twins-laird
-  x: 1560
-  y: 815
+  x: 1584
+  y: 828
   name: Twin's Laird 350
   type: weapon
   subtype: 狙擊槍（特殊版本）
   region: Mount Kalaga
-  approx: true
+  approx: false
   location: Lummox County、Kalaga Reservoir 東邊的樹林裡，一座小型狩獵台旁邊的地上。
   puzzle: false
   steps:
@@ -853,15 +812,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/twins-laird-350
-
 - id: w-unpacked-comshot
-  x: 1595
-  y: 3178
+  x: 1544
+  y: 3206
   name: Unpacked Comshot 12
   type: weapon
   subtype: 霰彈槍（特殊版本）
   region: Key Lento
-  approx: true
+  approx: false
   location: Key Lento 西北岸的一棟房子，二樓後側臥室的浴室門後，靠在牆上。
   puzzle: true
   steps:
@@ -873,15 +831,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/weapons/unpacked-comshot-12
-
 - id: v-royal-ruby-emerus
-  x: 2150
-  y: 1800
+  x: 2166
+  y: 1818
   name: Royal Ruby Emerus
   type: vehicle
   subtype: 超跑
   region: Rialto Islands
-  approx: true
+  approx: false
   location: Rialto Islands，一位毒梟的住所前。血紅色客製塗裝。
   puzzle: false
   steps:
@@ -892,15 +849,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus
-
 - id: v-purple-drank-emerus
-  x: 2162
-  y: 2046
+  x: 2076
+  y: 2008
   name: Purple Drank Emerus
   type: vehicle
   subtype: 超跑
   region: Waxman Island
-  approx: true
+  approx: false
   location: Waxman Island，被一群偷車賊藏起來的超跑，附客製改裝和珍珠烤漆。
   puzzle: false
   steps:
@@ -911,15 +867,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/purple-drank-emerus
-
 - id: v-dantes-vitello
-  x: 2200
-  y: 1965
+  x: 2170
+  y: 1997
   name: Dante's Vitello
   type: vehicle
   subtype: 跑車
   region: Starfish Island
-  approx: true
+  approx: false
   location: Starfish Island，Dante Fresh 的豪宅。
   puzzle: false
   steps:
@@ -930,15 +885,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/dantes-vitello
-
 - id: v-big-cat-furia
-  x: 2216
-  y: 1982
+  x: 2227
+  y: 1950
   name: Big Cat Furia
   type: vehicle
   subtype: 超跑
   region: Starfish Island
-  approx: true
+  approx: false
   location: Starfish Island 的一棟豪宅，豹紋塗裝的 Furia。
   puzzle: false
   steps:
@@ -949,15 +903,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/big-cat-furia
-
 - id: v-gilded-dubsta
-  x: 2192
-  y: 1990
+  x: 2168
+  y: 1987
   name: Gilded Dubsta
   type: vehicle
   subtype: 越野車（SUV）
   region: Starfish Island
-  approx: true
+  approx: false
   location: Starfish Island 的一棟豪宅車庫裡，全車金色，旁邊停著兩台金色水上摩托車。
   puzzle: true
   steps:
@@ -970,34 +923,33 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/gilded-dubsta
-
 - id: v-gold-rush-tempesta
-  x: 2350
-  y: 2015
+  x: 2358
+  y: 1606
   name: Gold Rush Tempesta
   type: vehicle
   subtype: 超跑
-  region: Ocean Beach
+  region: Washington Beach
   approx: true
-  location: Ocean Beach 一家餐廳外，金色的 Tempesta。
+  location: 沙洲島最北端（官方地圖標示 Washington Beach 一帶）的餐廳外，金色的 Tempesta。GTABase 文字寫在 Ocean Beach，但其位置截圖標在這裡，本站依截圖標示。
   puzzle: false
   steps:
-  - 前往 Ocean Beach，在餐廳外找到金色 Tempesta。
+  - 前往罪惡海灘沙洲島的最北端（Washington Beach 北側）。
+  - 在餐廳外找到金色 Tempesta。
   video: https://www.youtube.com/watch?v=vCR10hpF1fc
   video_title: How To Get SECRET GOLD LAMBORGHINI in GTA 6! (Pegassi Gold Rush Tempesta Location)
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/gold-rush-tempesta
-
 - id: v-chameleon-elegy
-  x: 2368
-  y: 1994
+  x: 2325
+  y: 1853
   name: Chameleon Elegy
   type: vehicle
   subtype: 跑車
-  region: Ocean Beach
-  approx: true
-  location: Ocean Beach 一排公寓的後面，變色烤漆的賽車版 Elegy。
+  region: Vice Beach
+  approx: false
+  location: Vice Beach 公園北側一排公寓的後面，變色烤漆的賽車版 Elegy。GTABase 文字寫 Ocean Beach，位置截圖標在這裡。
   puzzle: true
   steps:
   - 有玩家回報這台只在晚上出現，請在夜間前往。
@@ -1005,15 +957,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/chameleon-elegy
-
 - id: v-hornet-growler
-  x: 2342
-  y: 1996
+  x: 2358
+  y: 2100
   name: Hornet Growler
   type: vehicle
   subtype: 跑車
   region: Ocean Beach
-  approx: true
+  approx: false
   location: Ocean Beach 的一座立體停車場，二樓中間區域。
   puzzle: false
   steps:
@@ -1022,15 +973,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/hornet-growler
-
 - id: v-mojito-tempesta
-  x: 2041
-  y: 2275
+  x: 2001
+  y: 2305
   name: Mojito Tempesta
   type: vehicle
   subtype: 超跑
   region: Tequesta Retreat
-  approx: true
+  approx: false
   location: Tequesta Retreat 一間飯店外。
   puzzle: false
   steps:
@@ -1040,10 +990,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/mojito-tempesta
-
 - id: v-tsunami-zorrusso
-  x: 1862
-  y: 2530
+  x: 1870
+  y: 2558
   name: Tsunami Zorrusso
   type: vehicle
   subtype: 超跑
@@ -1058,15 +1007,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/tsunami-zorrusso
-
 - id: v-spiderweb-coquette
-  x: 1640
-  y: 3185
+  x: 1708
+  y: 3020
   name: Spiderweb Coquette
   type: vehicle
   subtype: 跑車
   region: Key Lento
-  approx: true
+  approx: false
   location: Key Lento 一棟剛開完派對的房子，樓下車庫裡。
   puzzle: true
   steps:
@@ -1079,10 +1027,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette
-
 - id: v-turbo-ruiner
-  x: 1655
-  y: 3168
+  x: 1657
+  y: 3140
   name: Turbo Ruiner
   type: vehicle
   subtype: 肌肉車
@@ -1097,10 +1044,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/turbo-ruiner
-
 - id: v-pixel-elegy
-  x: 815
-  y: 2035
+  x: 786
+  y: 2089
   name: Pixel Elegy
   type: vehicle
   subtype: 跑車
@@ -1118,10 +1064,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/pixel-elegy
-
 - id: v-emancipator-stallion
-  x: 1570
-  y: 1395
+  x: 1414
+  y: 1334
   name: Emancipator Stallion
   type: vehicle
   subtype: 肌肉車
@@ -1138,10 +1083,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/emancipator-stallion
-
 - id: v-red-apple-rancher
-  x: 1060
-  y: 1130
+  x: 1000
+  y: 1088
   name: Red Apple Orchard Rancher
   type: vehicle
   subtype: 越野車
@@ -1158,30 +1102,29 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/red-apple-orchard-rancher
-
 - id: v-malibu-zombie-bobber
-  x: 1737
-  y: 2731
+  x: 2401
+  y: 1773
   name: Malibu Zombie Bobber
   type: vehicle
   subtype: 機車
-  region: T.H. Power Station
+  region: Vice Beach
   approx: true
-  location: Hamlet 東南方的發電廠（T.H. Power Station），要先經歷一段「奇怪的經歷」才會出現。是致敬 PS2 版《罪惡城》的彩蛋。
+  location: GTABase 的位置截圖標在 Vice Beach 公園北側；文字說明則是在發電廠（T.H. Power Station）經歷一段「奇怪的經歷」後取得。推測發電廠是觸發地點、機車出現在 Vice Beach，請以示範影片為準。致敬 PS2 版《罪惡城》的彩蛋。
   puzzle: true
   steps:
   - 這是《罪惡城》彩蛋：機車有 1980 年代風格塗裝，有影片稱還能拿到 Tommy 的襯衫。
-  - 前往 T.H. Power Station 發電廠觸發事件。
+  - 先到 Hamlet 東南方的 T.H. Power Station 發電廠觸發事件。
+  - 之後到 Vice Beach 公園北側取得機車（依位置截圖）。
   - 觸發條件比較複雜，請直接看 IGN 的示範影片。
   video: https://www.youtube.com/watch?v=gNMTCbS8Ytg
   video_title: GTA 6 - How to Find the PS2 Vice City Easter Egg | IGN
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber
-
 - id: v-hung-carbon-rs
-  x: 1830
-  y: 1500
+  x: 1714
+  y: 1381
   name: Hung Carbon RS
   type: vehicle
   subtype: 機車
@@ -1195,10 +1138,9 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs
-
 - id: v-midsummer-erode
-  x: 1380
-  y: 620
+  x: 1295
+  y: 572
   name: Midsummer Erode
   type: vehicle
   subtype: 機車
@@ -1214,10 +1156,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/midsummer-erode
-
 - id: v-tormentor-street-blazer
-  x: 1320
-  y: 535
+  x: 1330
+  y: 520
   name: Tormentor Street Blazer
   type: vehicle
   subtype: 沙灘車（ATV）
@@ -1233,15 +1174,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer
-
 - id: v-obsidian-sovereign
-  x: 690
-  y: 1165
+  x: 727
+  y: 1127
   name: Obsidian Sovereign
   type: vehicle
   subtype: 機車
   region: Draper Island
-  approx: true
+  approx: false
   location: Draper Island，疊在藍色貨櫃上方的 SCOOP 貨櫃裡。
   puzzle: true
   steps:
@@ -1254,10 +1194,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/obsidian-sovereign
-
 - id: v-oubliette-coquette
-  x: 1906
-  y: 1792
+  x: 1879
+  y: 1826
   name: Oubliette Coquette
   type: vehicle
   subtype: 跑車
@@ -1271,15 +1210,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/oubliette-coquette
-
 - id: v-booty-fcr
-  x: 1560
-  y: 2178
+  x: 1725
+  y: 2253
   name: Booty FCR 1000
   type: vehicle
   subtype: 機車
   region: VCIA
-  approx: true
+  approx: false
   location: VCIA 機場的一間倉庫，金色車架、超粗輪胎。
   puzzle: false
   steps:
@@ -1288,15 +1226,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000
-
 - id: v-atlantic-volatus
-  x: 1600
-  y: 2172
+  x: 1709
+  y: 2131
   name: Atlantic Volatus
   type: vehicle
   subtype: 直升機
   region: VCIA
-  approx: true
+  approx: false
   location: VCIA 機場的機庫，海洋迷彩塗裝。
   puzzle: false
   steps:
@@ -1304,15 +1241,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/atlantic-volatus
-
 - id: v-love-fist-shamal
-  x: 1615
-  y: 2192
+  x: 1607
+  y: 2082
   name: Love Fist Shamal
   type: vehicle
   subtype: 噴射客機
   region: VCIA
-  approx: true
+  approx: false
   location: VCIA 機場的機庫，印滿 Love Fist 樂團標誌（GTA 老玩家應該很熟）。
   puzzle: false
   steps:
@@ -1320,15 +1256,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/love-fist-shamal
-
 - id: v-love-fist-youga
-  x: 1632
-  y: 2204
+  x: 1607
+  y: 2085
   name: Love Fist Youga
   type: vehicle
   subtype: 廂型車
   region: VCIA
-  approx: true
+  approx: false
   location: VCIA 機場的機庫，Love Fist 樂團塗裝的廂型車。
   puzzle: false
   steps:
@@ -1336,10 +1271,9 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/love-fist-youga
-
 - id: v-dragonfly-volatus
-  x: 1975
-  y: 2045
+  x: 1974
+  y: 2107
   name: Dragonfly Volatus
   type: vehicle
   subtype: 直升機
@@ -1353,10 +1287,9 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus
-
 - id: v-silver-bullet-mallard
-  x: 664
-  y: 1484
+  x: 754
+  y: 1430
   name: Silver Bullet Mallard
   type: vehicle
   subtype: 飛機
@@ -1371,15 +1304,14 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/silver-bullet-mallard
-
 - id: v-blazing-mallard
-  x: 930
-  y: 2440
+  x: 979
+  y: 2514
   name: Blazing Mallard
   type: vehicle
   subtype: 飛機
   region: Bobcat Key
-  approx: true
+  approx: false
   location: Bobcat Key 機場的機庫，火焰塗裝。
   puzzle: false
   steps:
@@ -1387,15 +1319,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/blazing-mallard
-
 - id: v-stolen-valor
-  x: 946
-  y: 2450
+  x: 970
+  y: 2480
   name: Stolen Valor 300-H
   type: vehicle
   subtype: 飛機
   region: Bobcat Key
-  approx: true
+  approx: false
   location: Bobcat Key 的機場，改得有點像軍用機。
   puzzle: false
   steps:
@@ -1405,10 +1336,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/stolen-valor-300-h
-
 - id: v-bogskimmer-sea-sparrow
-  x: 1380
-  y: 1800
+  x: 1285
+  y: 1900
   name: Bogskimmer Sea Sparrow
   type: vehicle
   subtype: 直升機
@@ -1421,15 +1351,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow
-
 - id: v-will-o-wisp
-  x: 1396
-  y: 1812
+  x: 1363
+  y: 1706
   name: Will O' The Wisp Airboat
   type: vehicle
   subtype: 氣墊船
   region: Buckskin Swamp
-  approx: true
+  approx: false
   location: Buckskin Swamp 的一座碼頭，火焰貼紙的氣墊船。
   puzzle: false
   steps:
@@ -1437,15 +1366,14 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/will-o-the-wisp-airboat
-
 - id: v-meteor-duster
-  x: 1338
-  y: 1062
+  x: 1245
+  y: 1050
   name: Meteor Duster
   type: vehicle
   subtype: 飛機
   region: North Kelly County
-  approx: true
+  approx: false
   location: North Kelly County 的一座小型跑道。
   puzzle: false
   steps:
@@ -1453,16 +1381,15 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/meteor-duster
-
 - id: v-pussycat-mammatus
-  x: 1270
-  y: 2530
+  x: 1547
+  y: 2888
   name: Pussycat Mammatus
   type: vehicle
   subtype: 飛機
-  region: Grassrivers
-  approx: true
-  location: Grassrivers 的一座機庫。
+  region: Pelican Valley
+  approx: false
+  location: Pelican Valley 小型跑道旁的機庫（GTABase 文字寫 Grassrivers 的機庫，位置截圖標在這條跑道）。
   puzzle: false
   steps:
   - 前往 Grassrivers 的機庫找到這架飛機。
@@ -1471,10 +1398,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/pussycat-mammatus
-
 - id: v-venomous-marshall
-  x: 1380
-  y: 880
+  x: 1525
+  y: 663
   name: Venomous Marshall
   type: vehicle
   subtype: 怪物卡車
@@ -1490,10 +1416,9 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/venomous-marshall
-
 - id: v-truther-burrito
-  x: 1835
-  y: 895
+  x: 1889
+  y: 934
   name: Truther Burrito
   type: vehicle
   subtype: 廂型車
@@ -1506,7 +1431,6 @@
   status: 單一來源（GTABase）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/truther-burrito
-
 - id: v-cheetah-1010
   name: Cheetah 1010
   type: vehicle
