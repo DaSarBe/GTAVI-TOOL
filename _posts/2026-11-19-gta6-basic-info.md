@@ -2,7 +2,7 @@
 layout: post
 title: "GTA6 基本資訊整理：平台、價格、預載、主角與舞台一次看"
 category_name: 新手入門
-updated: 2026-12-03
+updated: 2026-12-06
 description: "GTA6（GTA VI）上市日 2026-11-19 基本資訊整理：支援平台、標準版與終極版價格、預載與容量、PC 與 Online 狀態、雙主角與雷歐尼達舞台。"
 ---
 
@@ -57,7 +57,7 @@ GTA VI 今天（2026-11-19）上市了！這篇是新手懶人包，把大家最
 
 - 評分：Metacritic（PS5）99 分，與《薩爾達傳說：時之笛》並列史上最高分（已確認），分數可能隨後續評論變動。整理在：[GTA6 評價整理]({{ '/guides/2026/11/gta6-reviews/' | relative_url }})
 - 畫面：Rockstar 官方表示 PS5、PS5 Pro、Xbox Series X|S 都以 30 FPS 為目標，上市時沒有官方 60 FPS 效能模式（已確認）。設定建議看：[GTA6 畫面與瞄準設定建議]({{ '/guides/2026/11/gta6-settings-aim/' | relative_url }})
-- 更新檔：上市前有 01.002.000 更新（11/13 開始推送），Rockstar 未公布更新內容。上市後首個更新 01.002.002 已在 11/23 推出，修正 7 項問題，見：[GTA6 更新檔紀錄]({{ '/guides/2026/12/gta6-patch-notes/' | relative_url }})
+- 更新檔：上市前有 01.002.000 更新（11/13 開始推送），Rockstar 未公布更新內容。上市後首個更新 01.002.002 在 11/23 推出、修正 7 項問題；第二個更新 01.003.000 在 11/30 推出、修正 117 項問題（都沒有新增 60 FPS），見：[GTA6 更新檔紀錄]({{ '/guides/2026/12/gta6-patch-notes/' | relative_url }})
 - 官方銷量：Take-Two 於 2026-11-20 的 SEC 8-K 文件公布，上市前已售出 3,250 萬套，首日零售額約 37.9 億美元（公司估計，截至 11/19 結束）；上市前 Sensor Tower 的估計較低（約 2,458 萬套、23.6 億美元）。詳見：[GTA6 評價整理]({{ '/guides/2026/11/gta6-reviews/' | relative_url }})
 - 其他整理：[獎盃總覽]({{ '/guides/2026/11/gta6-trophies/' | relative_url }})、[主線任務與章節]({{ '/guides/2026/11/gta6-missions-chapters/' | relative_url }})、[收集品總覽]({{ '/guides/2026/11/gta6-collectibles/' | relative_url }})、[秘籍作弊碼]({{ '/guides/2026/11/gta6-cheats/' | relative_url }})、[前期賺錢]({{ '/guides/2026/11/gta6-early-money/' | relative_url }})、[通緝系統]({{ '/guides/2026/11/gta6-wanted-system/' | relative_url }})
 

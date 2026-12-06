@@ -270,13 +270,13 @@
   - https://slashgear.com/2321327/gta-6-how-to-steal-fighter-jet-from-military-base-location/
   - https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/
 - id: w-buntosaurus-bat
-  x: 1243
-  y: 1318
+  x: 1213
+  y: 1383
   name: Buntosaurus Bat
   type: weapon
   subtype: 近戰（球棒）
   region: Frogswater
-  approx: true
+  approx: false
   location: Frogswater 的 Dino Golf（SR-32 公路旁），右側其中一個打擊練習籠裡。
   puzzle: false
   steps:
@@ -286,15 +286,15 @@
   video_title: GTA 6 Buntosaurus Bat Unique Secret Weapon Location
   status: 已確認（GTABase＋示範影片）
   sources:
-  - https://www.gtabase.com/gta-6/weapons/buntosaurus-bat
+  - https://www.gtabase.com/gta-6/weapons/brontasaurus-bat
 - id: w-candy-suxxx-bat
-  x: 1850
-  y: 2524
+  x: 1868
+  y: 2565
   name: Candy Suxxx Bat
   type: weapon
   subtype: 近戰（球棒）
   region: Peacock Estates
-  approx: true
+  approx: false
   location: Peacock Estates，成人片大亨 Gil Reynolds 的豪宅裡。
   puzzle: false
   steps:
@@ -419,8 +419,8 @@
   sources:
   - https://www.gtabase.com/gta-6/weapons/cursed-knife
 - id: w-deadringer-1922
-  x: 1580
-  y: 585
+  x: 1630
+  y: 605
   name: Deadringer 1922
   type: weapon
   subtype: 手槍（特殊版本）
@@ -435,10 +435,10 @@
   video_title: GTA 6 Deadringer 1922 & Money Bag 1922 Legendary Pistols Location
   status: 已確認（GTABase＋示範影片）
   sources:
-  - https://www.gtabase.com/gta-6/weapons/deadringer-1922
+  - https://www.gtabase.com/gta-6/weapons/deadringer-1992
 - id: w-money-bag-1922
-  x: 1594
-  y: 590
+  x: 1636
+  y: 608
   name: Money Bag 1922
   type: weapon
   subtype: 手槍（特殊版本）
@@ -453,7 +453,7 @@
   video_title: GTA 6 Deadringer 1922 & Money Bag 1922 Legendary Pistols Location
   status: 已確認（GTABase＋示範影片）
   sources:
-  - https://www.gtabase.com/gta-6/weapons/money-bag-1922
+  - https://www.gtabase.com/gta-6/weapons/money-bag-1992
 - id: w-dirty-drifter
   x: 1350
   y: 516
@@ -616,8 +616,8 @@
   sources:
   - https://www.gtabase.com/gta-6/weapons/lyles-h-l-38
 - id: w-marthas-1922
-  x: 1446
-  y: 650
+  x: 1380
+  y: 600
   name: Martha's 1922
   type: weapon
   subtype: 手槍（特殊版本）
@@ -633,7 +633,7 @@
   video_title: GTA 6 Martha's 1922 Legendary Pistol Location
   status: 已確認（GTABase＋示範影片）
   sources:
-  - https://www.gtabase.com/gta-6/weapons/marthas-1922
+  - https://www.gtabase.com/gta-6/weapons/marthas-1992
 - id: w-mercenary-lmg6
   x: 2224
   y: 2112
@@ -1449,3 +1449,20 @@
   status: 已確認（GTABase＋示範影片）
   sources:
   - https://www.gtabase.com/gta-6/vehicles/1010-cheetah
+- id: w-convict-kalinga
+  x: 1158
+  y: 1705
+  name: Convict Kalinga .50
+  type: weapon
+  subtype: 手槍（Kalinga .50 特殊版本，不能改裝）
+  region: Kelly County
+  approx: true
+  location: Kelly County、Leonida 州立監獄東北方，逃犯藏身的穀倉地下。
+  puzzle: true
+  steps:
+  - 前往 Leonida 州立監獄東北方的「逃犯（Escaped Prisoners）」穀倉。
+  - 進入穀倉的地下通道，沿著坍塌的隧道走到盡頭。
+  - 在一名死去的囚犯旁邊找到這把手槍。
+  status: 單一來源（GTABase）
+  sources:
+  - https://www.gtabase.com/gta-6/weapons/convict-kalinga-50

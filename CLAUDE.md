@@ -26,6 +26,7 @@
    **不可當依據**：內容農場、鏡像站、AI 生成站（例：gtaboom、tracker.gg、metaforge.app、*.pages.dev、u7buy、beatcopgame、stealthygaming）、上市前（2026-11-19 前）的傳聞。
 4. **不整段複製**：事實用自己的話改寫，文末「## 參考來源」附原始網址。不要把別站的整個資料庫搬過來，挑選後整理。
 5. **YouTube 影片**：只放搜尋結果裡實際存在、標題寫明該物品名稱的影片，並用 `https://www.youtube.com/oembed?url=...&format=json` 確認回 200（可嵌入）。
+   找影片用 WebSearch（例如「GTA 6 <物品名> location」），不要用 curl 抓 YouTube 搜尋頁或帶任何偽裝的 User-Agent。
 6. **網路存取**：只用一般方式讀取公開頁面。網站回 403 或擋自動讀取時就跳過，**不要偽裝 User-Agent 或用任何方式繞過封鎖**。
 7. 不提供外掛、修改器、代刷等違反 Rockstar 使用條款的內容。
 
